@@ -22,7 +22,6 @@ https://video.angelustv.ro/hls/angelustv.m3u8
 #EXTINF:-1 group-title="România" tvg-id="Antena1.ro@HD",Antena 1 HD (1440p)
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi01/live2_aws4_sdi01_5000k.m3u8
 #EXTINF:-1 group-title="România" tvg-id="Antena3CNN.ro@SD",Antena 3 CNN (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36 Edg/155.0.0.0
 https://live3vox.antenaplay.ro/a3free/a3free.m3u8
 #EXTINF:-1 group-title="România" tvg-id="Antena3CNN.ro@SD",Antena 3 CNN (576i)
 http://edge02.cdn.omxx.net/live/ro/ro/unit/antena_3/index.m3u8
@@ -72,16 +71,9 @@ http://91.235.165.117:8002/play/bautyon_hd/index.m3u8
 https://bihor-tv.ro/hls/bihortv.m3u8
 #EXTINF:-1 group-title="România" tvg-id="BollywoodClassic.ro@Romania",Bollywood Classic Romania (576p)
 https://hls02ns.antenaplay.ro/hls/bollywood-sd/index.m3u8
-#EXTINF:-1 group-title="România" tvg-id="BollywoodClassic.ro@Romania",Bollywood Classic Romania
-#EXTVLCOPT:http-referrer=https://cool-tv.net/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
-https://flash1.bogulus1.cfd/boly/usergenr9j8s2t.m3u8
-#EXTINF:-1 group-title="România" tvg-id="BollywoodHD.ro@SD",Bollywood HD (1080p)
-http://103.213.31.109:90/BollywoodHD/playlist.m3u8
 #EXTINF:-1 group-title="România" tvg-id="BollywoodHD.ro@Russia",Bollywood HD Russia (576p)
 https://xykt-fix.github.io/cinerama_edge01/hls/BOLLYWOOD_RU/Movie009.m3u8
 #EXTINF:-1 group-title="România" tvg-id="BoomTV.ro@HD",Boom TV (1080p)
-#EXTVLCOPT:http-referrer=https://tvboom.ro/
 https://tvboom.ro/live-tv/live.m3u8
 #EXTINF:-1 group-title="România" tvg-id="BucovinaTV.ro@SD",Bucovina TV (576i)
 https://www.bucovinatv.ro/proxy/video/playlist.m3u8
@@ -103,12 +95,8 @@ https://stream1.antenaplay.ro/live/ComedyPlay/chunklist.m3u8
 https://651c69fa2ff4e.streamlock.net/ctv/_definst_/livecredo/playlist.m3u8
 #EXTINF:-1 group-title="România" tvg-id="CredoTV.ro@SD",Credo TV (720p) [Not 24/7]
 http://cdn.credonet.tv:1935/ctv/livecredo/playlist.m3u8
-#EXTINF:-1 group-title="România" tvg-id="CredoTV.ro@SD",Credo TV (720p) [Not 24/7]
-https://5bb3298db4821.streamlock.net/ctv/livecredo/playlist.m3u8
 #EXTINF:-1 group-title="România" tvg-id="CrimePlusInvestigation.ro@SD",Crime + Investigation
 https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/crymeinv2/usergen9o4n2srnd.m3u8
-#EXTINF:-1 group-title="România" tvg-id="DeParintiro.ro@SD",DeParinti.ro (576p)
-https://live77cdn2.antenaplay.ro/live2_fast/ch4/stream.m3u8
 #EXTINF:-1 group-title="România" tvg-id="Digi24.ro@SD",Digi 24 (720p)
 https://edge-ar.rcs-rds.ro/digi24ar/index.m3u8
 #EXTINF:-1 group-title="România" tvg-id="DigiSport1.ro@HD",Digi Sport 1 HD (1080i)
@@ -121,16 +109,8 @@ http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_3/index.m3u8
 http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_4/index.m3u8
 #EXTINF:-1 group-title="România" tvg-id="DisneyChannel.ro@SD",Disney Channel (576i)
 https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/dysnee/usergendx0k2rnd.m3u8
-#EXTINF:-1 group-title="România" tvg-id="DisneyChannel.ro@SD",Disney Channel
-#EXTVLCOPT:http-referrer=https://cool-tv.net/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
-https://galandriel1.thobias11.cfd/dysnee/usergendx0k2rnd.m3u8
 #EXTINF:-1 group-title="România" tvg-id="DisneyJunior.ro@SD",Disney Junior (576i)
 https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/disjr/usergendxvoq4rnd.m3u8
-#EXTINF:-1 group-title="România" tvg-id="DisneyJunior.ro@SD",Disney Junior
-#EXTVLCOPT:http-referrer=https://cool-tv.net/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
-https://atlantida1.aquax1.cfd/disjr/usergendxvoq4rnd.m3u8
 #EXTINF:-1 group-title="România" tvg-id="DottoTV.ro@SD",Dotto TV (1080p)
 https://live.dottotv.ro/index.m3u8
 #EXTINF:-1 group-title="România" tvg-id="DuckTV.ro@SD",Duck TV
@@ -178,7 +158,6 @@ https://netstreaming.eu/hd1.m3u8
 #EXTINF:-1 group-title="România" tvg-id="IasiTVLife.ro@SD",IasiTV Life (1080p) [Not 24/7]
 https://tv.streambox.ro/hls/itv/index.m3u8
 #EXTINF:-1 group-title="România" tvg-id="ImpactTV.ro@HD",Impact TV (1080p)
-#EXTVLCOPT:http-referrer=https://tvimpact.ro/
 https://live.tvimpact.ro:8088/hevc/index.m3u8
 #EXTINF:-1 group-title="România" tvg-id="ImpactTV2.ro@HD",Impact TV 2 (1080p)
 https://online.tvimpact.live/hls/impact_tv2.m3u8
@@ -192,8 +171,6 @@ https://live77cdn2.antenaplay.ro/live2_fast/ch7/stream.m3u8
 https://hls02ns.antenaplay.ro/hls/inedit-tv-hd/index.m3u8
 #EXTINF:-1 group-title="România" tvg-id="InfoHD.ro@SD",Info HD (576i)
 https://netstreaming.eu/InfoHd.m3u8
-#EXTINF:-1 group-title="România" tvg-id="InformatiaTV.ro@SD",Informatia TV
-https://informatia.streamnet.ro/mobile_tv/informatiatv.m3u8
 #EXTINF:-1 group-title="România" tvg-id="Insulanonstop.ro@SD",Insula non stop (576i)
 https://live77cdn2.antenaplay.ro/live2_sdi05/live2_sdi05.m3u8
 #EXTINF:-1 group-title="România" tvg-id="IntermediaTV.ro@SD",Intermedia TV (576p)
@@ -206,22 +183,14 @@ https://live77cdn2.antenaplay.ro/live2_fast/ch2/stream.m3u8
 https://jobtvserver.eu/hls/stream.m3u8
 #EXTINF:-1 group-title="România" tvg-id="JOBTV.ro@SD",JOB TV (1080i)
 https://jobtvserver.eu/hls/stream_src/index.m3u8
-#EXTINF:-1 group-title="România" tvg-id="KanalD.ro@SD",Kanal D (480p)
-https://stream1.kanald.ro/iphone/knd-live.m3u8
-#EXTINF:-1 group-title="România" tvg-id="KanalD2.ro@SD",Kanal D2 (1080i)
-https://stream2.kanald.ro/iphone/knd2-live.m3u8
 #EXTINF:-1 group-title="România" tvg-id="KapitalTV.ro@SD",Kapital TV (576i)
 https://hls02ns.antenaplay.ro/hls/kapital-tv-sd/index.m3u8
-#EXTINF:-1 group-title="România" tvg-id="KissTV.ro@SD",Kiss TV (1080p)
-https://tv.broadcasting.ro/kisstv/a629c031-2170-4ee9-a36d-87a891aa3131.m3u8
 #EXTINF:-1 group-title="România" tvg-id="LightChannel.ro@SD",Light Channel (480p) [Not 24/7]
 http://streamer1.streamhost.org:1935/salive/GMIlcbgM/playlist.m3u8
 #EXTINF:-1 group-title="România" tvg-id="LiraTV.es@SD",LiraTV (720p)
 https://cloud2.streaminglivehd.com:1936/liratv/liratv/playlist.m3u8
 #EXTINF:-1 group-title="România" tvg-id="M9TVRomania.ro@SD",M9TV Romania (576i)
 https://netstreaming.eu/m9tv.m3u8
-#EXTINF:-1 group-title="România" tvg-id="MagicTV.ro@SD",Magic TV (720p)
-https://tv.broadcasting.ro/magictv/925f90db-5c88-4190-a53d-5163cdffe6f4.m3u8
 #EXTINF:-1 group-title="România" tvg-id="mditv.ro@SD",mditv (576i) [Not 24/7]
 http://91.235.165.117:8001/play/a01p/index.m3u8
 #EXTINF:-1 group-title="România" tvg-id="MediCOOLTV.ro@SD",MediCOOL TV
@@ -236,8 +205,6 @@ https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/minimaxy/userg
 https://stream1.antenaplay.ro/live/MireasaExtra/playlist.m3u8
 #EXTINF:-1 group-title="România" tvg-id="Mireasa.ro@SD",Mireasa (480p)
 https://live77cdn2.antenaplay.ro/live2_mireasaunu/live2_mireasaunu.m3u8
-#EXTINF:-1 group-title="România" tvg-id="MireasaExtra.ro@SD",Mireasa Extra
-rtmp://stream1.antenaplay.ro/live/MireasaExtra
 #EXTINF:-1 group-title="România" tvg-id="MireasaPlus.ro@SD",Mireasa+ (480p)
 https://live77cdn2.antenaplay.ro/live2_mireasadoi/live2_mireasadoi.m3u8
 #EXTINF:-1 group-title="România" tvg-id="MISATV.ro@SD",MISA TV (720p)
@@ -264,10 +231,6 @@ https://live.nasul.tv/live/stream.m3u8
 https://hls01ns.antenaplay.ro/hls/n24-plus-sd/index.m3u8
 #EXTINF:-1 group-title="România" tvg-id="NationalGeographic.ro@SD",National Geographic (576i)
 https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/ngeo/usergenrnd84oeigt.m3u8
-#EXTINF:-1 group-title="România" tvg-id="NationalGeographicWild.ro@SD",National Geographic Wild
-#EXTVLCOPT:http-referrer=https://cool-tv.net/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
-https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8
 #EXTINF:-1 group-title="România" tvg-id="NationalGeographicWild.ro@HD",National Geographic Wild HD (1080i)
 https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8
 #EXTINF:-1 group-title="România" tvg-id="NationalTV.ro@SD",National TV
@@ -278,8 +241,6 @@ http://91.235.165.117:8002/play/a098/index.m3u8
 https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8
 #EXTINF:-1 group-title="România" tvg-id="NCN.ro@SD",NCN (576p)
 https://hls01ns.antenaplay.ro/hls/ncn-sd/index.m3u8
-#EXTINF:-1 group-title="România" tvg-id="NHLAntenaPlay.ro@SD",NHL AntenaPlay (576p) [Not 24/7]
-https://stream1.antenaplay.ro/promo/nhl-19-2012/chunklist.m3u8
 #EXTINF:-1 group-title="România" tvg-id="NHLAntenaPlay.ro@SD",NHL AntenaPlay (576p) [Not 24/7]
 https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8
 #EXTINF:-1 group-title="România" tvg-id="NickJr.ro@SD",Nick Jr. (576i)
@@ -308,12 +269,8 @@ http://91.235.165.117:8001/play/a07y/index.m3u8
 http://91.235.165.117:8001/play/a07z/index.m3u8
 #EXTINF:-1 group-title="România" tvg-id="PrimaSport4.ro@SD",Prima Sport 4 (576p)
 http://91.235.165.117:8001/play/a080/index.m3u8
-#EXTINF:-1 group-title="România" tvg-id="PrimaSport4.ro@HD",Prima Sport 4 HD
-https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuk4%2Fusergendx3j2x4tqrnd-got.htm
 #EXTINF:-1 group-title="România" tvg-id="PrimaSport5.ro@HD",Prima Sport 5 HD (1080i)
 http://edge02.cdn.omxx.net/live/ro/ro/unit/prima_sport_5/index.m3u8
-#EXTINF:-1 group-title="România" tvg-id="PrimaTV.ro@SD",Prima TV
-http://89.44.231.73:7000/primatv
 #EXTINF:-1 group-title="România" tvg-id="PrimaTV.ro@HD",Prima TV HD (1080i)
 http://edge02.cdn.omxx.net/live/ro/ro/unit/prima_tv/index.m3u8
 #EXTINF:-1 group-title="România" tvg-id="ProArena.ro@HD",Pro Arena HD (1080p)
@@ -322,24 +279,16 @@ http://91.235.165.117:8001/play/a082/index.m3u8
 http://edge02.cdn.omxx.net/live/ro/ro/unit/pro_cinema/index.m3u8
 #EXTINF:-1 group-title="România" tvg-id="PROTV.ro@HD",PRO TV HD (1080p)
 http://91.235.165.117:8001/play/a08s/index.m3u8
-#EXTINF:-1 group-title="România" tvg-id="PROTVInternational.ro@SD",PRO TV International (576p)
-http://85.14.32.26:8800/udp/239.100.10.209:5000
 #EXTINF:-1 group-title="România" tvg-id="PROFI24TV.ro@SD",PROFI 24 TV (720p)
 https://live.ro24tv.ro/hls/stream.m3u8
 #EXTINF:-1 group-title="România" tvg-id="PROTVNews.ro@SD",PROTV News (1080p) [Geo-blocked]
-#EXTVLCOPT:http-referrer=https://www.voyo.ro
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://cmero-ott-live.ssl.cdn.cra.cz/channels/cme-ro-voyo-news/playlist-live_fullhd.m3u8
-#EXTINF:-1 group-title="România" tvg-id="QuantumTV.ro@SD",Quantum TV (576p)
-https://vs2140.vcdn.biz/0ca68e9e27bff1ff8d23519b5d9acbfe_megogo/live/hls/b/700_2490_4000/u_sid/0/o/190218421/rsid/0ad6062a-da94-4998-9598-08eece834674/u_uid/0/u_vod/0/u_device/cms_webandroid/u_devicekey/_site_mobile/lip/86.120.126.66*asn/u_srvc/109126/u_did/web_00eb8979dc50e08f4572830b5a96f2db28ddd9581263144fcb95c26c90424491/type.live/chunklist-sid9102974610344929476-b2490000.m3u8
 #EXTINF:-1 group-title="România" tvg-id="QubTV.ro@SD",Qub TV (720p)
 https://live.djemba.ro/memfs/474f9942-f72b-4130-817a-435cd54b2c36.m3u8
 #EXTINF:-1 group-title="România" tvg-id="RadioFxNet.ro@HD",Radio Fx Net (720p)
 https://streamlov.alsolnet.com/radiofxnet/live/playlist.m3u8
 #EXTINF:-1 group-title="România" tvg-id="RadioRomania3Net.ro@SD",Radio Romania 3Net (480p)
 https://media.3netmedia.ro/hls/stream.m3u8
-#EXTINF:-1 group-title="România" tvg-id="RadioRomaniaAntenaSatelor.ro@720p",Radio Romania Antena Satelor (720p) [Not 24/7]
-https://stream3.srr.ro/live/antenasatelor/chunklist_w1642210843.m3u8
 #EXTINF:-1 group-title="România" tvg-id="RadioRomaniaIasi.ro@SD",Radio Romania Iasi (576p)
 https://stream3.srr.ro/live/radio-iasi/playlist.m3u8
 #EXTINF:-1 group-title="România" tvg-id="RadioRomaniaOlteniaCraiova.ro@SD",Radio Romania Oltenia-Craiova (576p)
@@ -358,8 +307,6 @@ https://stream.realitatea.net/realitatea/sportiva_md/ts:playlist.m3u8
 https://stream.realitatea.net/realitatea/star_md/ts:playlist.m3u8
 #EXTINF:-1 group-title="România" tvg-id="RepublikaNewsTV.ro@SD",RepublikaNews TV
 https://v1.mediastreaming.ro/stream/hls/ploiestitv.m3u8
-#EXTINF:-1 group-title="România" tvg-id="RockTV.ro@SD",Rock TV (720p)
-https://tv.broadcasting.ro/rocktv/85c83a80-4f71-4f2d-a8d6-43f676896bcb.m3u8
 #EXTINF:-1 group-title="România" tvg-id="RomanTV.ro@SD",Roman TV (720p)
 https://twitch.n4ri.xyz/romantv__/index.m3u8
 #EXTINF:-1 group-title="România" tvg-id="RomaniaTV.ro@SD",Romania TV (576p)
@@ -390,9 +337,6 @@ http://91.235.165.117:8001/play/a087/index.m3u8
 https://livesptfm.com/SPTFM/Live/playlist.m3u8
 #EXTINF:-1 group-title="România" tvg-id="SuperTV.ro@SD",Super TV (576p)
 http://iptv.supertv.ro:8000/play/a001/index.m3u8
-#EXTINF:-1 group-title="România" tvg-id="SuperTV.ro@SD",Super TV (1080i) [Not 24/7]
-#EXTVLCOPT:http-referrer=https://supertv.ro
-https://live.supertv.ro/live/supertv/playlist.m3u8
 #EXTINF:-1 group-title="România" tvg-id="TarafTV.ro@SD",Taraf TV (576p)
 https://hls02ns.antenaplay.ro/hls/taraf-tv-sd/index.m3u8
 #EXTINF:-1 group-title="România" tvg-id="Tele7ABCHD.ro@SD",Tele7ABC HD (720p)
@@ -409,10 +353,6 @@ https://dvb.tennet.ro/mobile_tv/telestar.m3u8
 https://stream.tequilamusic.net/hls/tequila_tv.m3u8
 #EXTINF:-1 group-title="România" tvg-id="TimelessDiziChannel.ro@SD",Timeless Dizi Channel (576i)
 https://nosignal1.antenaplay.ro/hls/dzi-int-hd/index.m3u8
-#EXTINF:-1 group-title="România" tvg-id="TimelessDiziChannel.ro@SD",Timeless Dizi Channel
-#EXTVLCOPT:http-referrer=https://cool-tv.net/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
-https://atlantida1.aquax1.cfd/dizy/usergendlk0tas9c.m3u8
 #EXTINF:-1 group-title="România" tvg-id="TLC.ro@SD",TLC (576i)
 http://91.235.165.117:8001/play/a08f/index.m3u8
 #EXTINF:-1 group-title="România" tvg-id="TraditionalTV.ro@SD",Traditional TV (1080p)
@@ -437,10 +377,6 @@ https://hls01ns.antenaplay.ro/hls/tv-as-sd/index.m3u8
 http://78.96.33.89:8080
 #EXTINF:-1 group-title="România" tvg-id="TVPaprika.ro@SD",TV Paprika (576i)
 https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/papi/usergendxs3jk0s9nd.m3u8
-#EXTINF:-1 group-title="România" tvg-id="TVPaprika.ro@SD",TV Paprika
-#EXTVLCOPT:http-referrer=https://cool-tv.net/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
-https://galandriel1.thobias11.cfd/papi/usergendxs3jk0s9nd.m3u8
 #EXTINF:-1 group-title="România" tvg-id="TVSE.ro@SD",TV SE (576i)
 http://91.235.165.117:8001/play/a00p/index.m3u8
 #EXTINF:-1 group-title="România" tvg-id="TVSUD.ro@SD",TV SUD (1080p) [Geo-blocked]
@@ -475,10 +411,6 @@ https://tvr-folclor.lg.mncdn.com/tvrfolclor/smil:tvrfolclor.smil/playlist.m3u8
 https://tvr-iasi.lg.mncdn.com/tvriasi/smil:tvriasi.smil/playlist.m3u8
 #EXTINF:-1 group-title="România" tvg-id="TVRIasi.ro@SD",TVR Iasi (1080p) [Not 24/7]
 http://82.208.141.70:8778/1.m3u8
-#EXTINF:-1 group-title="România" tvg-id="TVRIasi.ro@SD",TVR Iasi (1080p) [Geo-blocked]
-#EXTVLCOPT:http-referrer=https://www.tvrplus.ro/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; rv:126.0) Gecko/20100101 Firefox/126.0
-https://tvr-tvriasi.cdn.zitec.com/live/tvriasi/main.m3u8
 #EXTINF:-1 group-title="România" tvg-id="TVRInfo.ro@SD",TVR Info (1440p)
 https://tvr-info.lg.mncdn.com/tvrinfo/smil:tvrinfo.smil/playlist.m3u8
 #EXTINF:-1 group-title="România" tvg-id="TVRInternational.ro@SD",TVR International (1440p)
@@ -513,8 +445,6 @@ https://live.agrotv.md/hls/agrotv/index.m3u8
 https://live.busuioctv.md/hls/busuioctv/index.m3u8
 #EXTINF:-1 group-title="Moldova" tvg-id="DrochiaTV.md@SD",Drochia TV (1080p)
 http://89.41.66.141:8000/tvdrochia
-#EXTINF:-1 group-title="Moldova" tvg-id="ExclusivTV.md@SD",Exclusiv TV
-rtmp://89.28.25.122/live/tnt_md
 #EXTINF:-1 group-title="Moldova" tvg-id="HitFM.md@SD",Hit FM (1080p)
 https://hitfm.nfthost.net/hls/hitfm/live_all/playlist.m3u8
 #EXTINF:-1 group-title="Moldova" tvg-id="Moldova1.md@SD",Moldova 1 (1080p)
@@ -527,16 +457,9 @@ https://moldovatv.ro/live-tv/live.m3u8
 http://89.38.8.130:39435
 #EXTINF:-1 group-title="Moldova" tvg-id="NorocTV.md@SD",Noroc TV
 https://media.noroc.tv/noroc/bitrate_1080p.m3u8
-#EXTINF:-1 group-title="Moldova" tvg-id="NorocTV.md@SD",Noroc TV (576p) [Not 24/7]
-https://live.noroc.tv/noroc/noroc.m3u8
 #EXTINF:-1 group-title="Moldova" tvg-id="PrivescEuTV.md@SD",Privesc.Eu TV (2160p)
 https://cachestar.privesc.eu/liniar/moldova/playlist.m3u8
-#EXTINF:-1 group-title="Moldova" tvg-id="PROTVChisinau.md@SD",PRO TV Chisinau (576p)
-http://178.76.68.60:7442/15/mpegts
-#EXTINF:-1 group-title="Moldova" tvg-id="PROTVChisinau.md@SD",PRO TV Chisinau (480p)
-https://stream.protv.md/live/sursa-1/index.m3u8
 #EXTINF:-1 group-title="Moldova" tvg-id="RadioChisinau.md@SD",Radio Chisinau (576p)
-#EXTVLCOPT:http-referrer=https://radiochisinau.md/
 https://radiochisinau.md/hls/RChisinau.m3u8
 #EXTINF:-1 group-title="Moldova" tvg-id="RadioMoldova.md@SD",Radio Moldova
 https://radiolive.trm.md/hls_rma/actualitati.m3u8
@@ -550,10 +473,6 @@ https://realitatealive.md/tv/rlive.m3u8
 http://188.237.212.16:8888/live/cameraFeed.m3u8
 #EXTINF:-1 group-title="Moldova" tvg-id="TezaurTV.md@SD",Tezaur TV (576i)
 https://tezaurtv.md/stream/index.m3u8
-#EXTINF:-1 group-title="Moldova" tvg-id="TSV.md@SD",TSV (1080p)
-https://tsv.md/stream/hls/tsv-online/index.m3u8
-#EXTINF:-1 group-title="Moldova" tvg-id="TVRMoldova.md@SD",TVR Moldova (720p)
-https://tvr-tvrmoldova.cdn.zitec.com/live/tvrmoldova/main.m3u8
 #EXTINF:-1 group-title="Moldova" tvg-id="TVRMoldova.md@HD",TVR Moldova HD (1440p)
 https://tvr-moldova.lg.mncdn.com/tvrmoldova/smil:tvrmoldova.smil/chunklist.m3u8
 #EXTINF:-1 group-title="Moldova" tvg-id="TVRMoldova.md@HD",TVR Moldova HD (1080p)
@@ -562,20 +481,12 @@ https://tvr-moldova.lg.mncdn.com/tvrmoldova/smil:tvrmoldova.smil/playlist.m3u8
 https://live.unutv.md/hls/unutv/index.m3u8
 #EXTINF:-1 group-title="Moldova" tvg-id="VoceaBasarabieiTV.md@SD",Vocea Basarabiei TV
 https://media.voceabasarabiei.md/vocea/bitrate_1080p.m3u8
-#EXTINF:-1 group-title="Moldova" tvg-id="VoceaBasarabieiTV.md@SD",Vocea Basarabiei TV (720p) [Not 24/7]
-https://storage.voceabasarabiei.md/vocea/vocea.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="1HDMusicTelevision.ru@HD",1HD Music Television (1080p)
-http://176.118.197.101/1HD/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="2x2.ru@SD",2x2 (576p)
-http://176.118.197.101/2x2/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="2x2.ru@SD",2x2 (576p)
 http://185.23.80.23:8080/2x2/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="2x2.ru@SD",2x2 (576p)
 http://flussonic.mkpnet.ru/tv-17540fb90079a865/video.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="2x2.ru@SD",2x2 (576i)
 https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?e=2068731801&s=tenr-yHXUv1wibfka78s2A&scheme=https
-#EXTINF:-1 group-title="Rusia" tvg-id="5minuttishiny.ru@SD",5 minut tishiny (1080p)
-https://cdn-dvr.ntv.ru/5_minut_tishiny/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="6TVGorlovka.ru@SD",6 TV Gorlovka (720p) [Geo-blocked]
 http://91.214.48.158:4022/udp/224.2.2.4:10000
 #EXTINF:-1 group-title="Rusia" tvg-id="360.ru@SD",360° (1080p)
@@ -592,12 +503,8 @@ http://178.134.1.158:8081/red/index.m3u8
 http://58.147.140.106:8000/play/a0ji/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="A2.ru@SD",A2 (576p)
 http://58.147.140.106:8000/play/a0jj/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Afontovo.ru@SD",Afontovo
-https://stream.afontovo.ru/hd.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="AISTTV.ru@SD",AIST TV (576p)
 http://194.143.148.28:8080/Aist/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Ani.ru@SD",Ani (576p)
-http://46.32.176.50/anitv/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="ANTENNA70sMovies.ru@HD",ANTENNA 70s Movies
 https://live.antenna-tv.com/70s/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="ANTENNA80sMovies.ru@HD",ANTENNA 80s Movies
@@ -668,140 +575,68 @@ http://185.121.1.163:8083/Avto24/index.m3u8
 http://178.134.1.158:8081/babytime/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="BabyTime.ru@SD",Baby Time (576p)
 https://fs.uplink.kz/baby_time/mono.m3u8?token=onlinetv
-#EXTINF:-1 group-title="Rusia" tvg-id="Balabol.ru@SD",Balabol (1080p)
-https://cdn-dvr.ntv.ru/Balabol/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Bober.ru@SD",Bober (576p)
-http://88.212.15.50/live/test_bober/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Bollywood.ru@HD",Bollywood HD (1080p)
 http://185.121.1.163:8083/Bollywood/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Bollywood.ru@HD",Bollywood HD (576p)
-http://176.118.197.101/Bollywood_HD/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="BRIDGE.ru@SD",BRIDGE (576p)
 http://58.147.140.106:8000/play/a0hw/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="BRIDGE.ru@SD",BRIDGE (576p)
 http://178.134.1.158:8081/BRIDGE/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="BRIDGE.ru@SD",BRIDGE (576p)
 http://194.143.148.28:8080/RT_DOC/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="BRIDGEDance.ru@SD",BRIDGE Dance (720p) [Geo-blocked]
-https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff09f290affe00013a80a9/720p.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="BRIDGEJazz.ru@SD",BRIDGE Jazz (720p) [Geo-blocked]
-https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff0a0390affe00013a80aa/720p.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="BRIDGERap.ru@SD",BRIDGE Rap (720p) [Geo-blocked]
-https://bridgemedia-hls.cdnvideo.ru/hls/live/6affed9990affe00013a80b1/720p.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="BRIDGERNB.ru@SD",BRIDGE RNB (720p) [Geo-blocked]
-https://bridgemedia-hls.cdnvideo.ru/hls/live/6affedb990affe00013a80b2/720p.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="BRIDGERock.ru@SD",BRIDGE Rock (576p)
 http://178.134.1.158:8081/BRIDGEROCK/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="BRIDGESoul.ru@SD",BRIDGE Soul (720p) [Geo-blocked]
-https://bridgemedia-hls.cdnvideo.ru/hls/live/6affed7590affe00013a80b0/720p.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="BRIDGESymphony.ru@SD",BRIDGE Symphony (720p) [Geo-blocked]
-https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff0d2a81d78600017e02c2/720p.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="BRIDGEVostok.ru@SD",BRIDGE Vostok (720p) [Geo-blocked]
-https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff1b6881d78600017e02c5/720p.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Carousel.ru@SD",Carousel (1080p)
-https://stream.russian-tv.com/stream?channel=karusel
 #EXTINF:-1 group-title="Rusia" tvg-id="Carousel.ru@Plus4",Carousel (720p)
 http://185.37.150.46/Karusel/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Carousel.ru@SD",Carousel (576p)
-http://88.212.15.50/live/test_karusel/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Carousel.ru@SD",Carousel (576p)
-https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="CartoonClassics.ru@SD",Cartoon Classics
 http://88.218.242.237:8001/Cartoon_Classics
-#EXTINF:-1 group-title="Rusia" tvg-id="Channel4.ru@SD",Channel 4 (1080p)
-https://river-3-370.rtbcdn.ru/stream/genetta-316.m9.rutube.ru/60Ro5OWl7WWOswbVMQlqFw/1795975765/c6f66b644424c117f41e48062719ceed/576p_stream.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Channel4.ru@SD",Channel 4 (576p)
 http://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_EKB1/hls/1024x576@2024/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Channel5International.ru@SD",Channel 5 International (576i)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/Channel_5/HLSv3-FTA/Channel_5.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Channel8.ru@SD",Channel 8 (576p)
-http://45.11.139.43:8555/8kanal/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Channel8.ru@SD",Channel 8 (576p)
 http://tshift-1.telecoma.tv/8channel/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Channel8.ru@SD",Channel 8 (576p)
-http://v4.proofix.ru/okino-tv/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Channel8.ru@SD",Channel 8 (576p)
-https://v4.proofix.ru/8tv-russia/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Channel8International.ru@SD",Channel 8 International (576p) [Geo-blocked]
-#EXTVLCOPT:http-referrer=http://live-11cinema.cdnvideo.net/11cinemanet/11cinemanet/playlist.m3u8
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 Edg/154.0.0.0
 http://live-11cinema.cdnvideo.net/11cinemanet/11cinemanet/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Channel8Novosibirsk.ru@SD",Channel 8 Novosibirsk (480i)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
 https://live-8knsk.cdnvideo.ru/8knsk/stream1/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Channel10.ru@SD",Channel 10 (576i)
 https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?e=2072611029&s=eqlTXebDP9wSWTZgre6BwQ&scheme=https
-#EXTINF:-1 group-title="Rusia" tvg-id="Channel12.ru@SD",Channel 12 (576p) [Geo-blocked]
-https://streaming.thestream.cyou/live/7004.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="ChannelOne.ru@SD",Channel One (576p)
-http://45.153.24.78/1TV/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="ChannelOne.ru@SD",Channel One (576p)
 http://178.217.49.7/1/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="ChannelOne.ru@Europa",Channel One Europa (1080p)
 https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0_v5.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="ChannelOne.ru@Europa",Channel One Europa (480p)
 https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0-1k_v5.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Cinema.ru@SD",Cinema
-http://catchup.videoline.ru/cinema/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="DanceHits80.ru@SD",DanceHits80
 http://dancehits80.denvs.ru:8080/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="DetvoraPlus.ru@HD",Detvora+ (1080p)
-https://cdn.rostelekom-tv.xyz/live/WAYU4PTJ_VVz4wAQ.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Doctor.ru@SD",Doctor (576p)
 http://178.134.1.158:8081/doktor/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Domkino.ru@SD",Dom kino (576p)
-http://88.212.15.50/live/test_dom_kino/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Domkino.ru@SD",Dom kino (576p)
 http://185.121.1.163:8083/DomKino/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="DomkinoPremium.ru@SD",Dom kino Premium (576p)
-http://88.212.15.50/live/test_dom_kino_premium/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Dorama.ru@SD",Dorama (576p)
-https://fs.uplink.kz/dorama/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Rusia" tvg-id="DumaTV.ru@SD",Duma TV (720p)
 http://185.23.80.23:8080/DumaTV/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Enisey.ru@SD",Enisey (576p)
-http://tshift-1.telecoma.tv/enisei/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Evrokino.ru@SD",Evrokino (576p)
-http://176.118.197.101/Evrokino/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="ExtremeSportsChannel.ru@SD",Extreme Sports Channel (576p)
-http://46.32.176.50/extremesport/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="FashionTV.ru@SD",FashionTV (1080p)
-http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="FONMusic.ru@SD",FON Music (576p)
 http://185.121.1.163:8083/THTMusic/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="FONTV.ru@HD",FON TV (1080p)
 https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="FONTV.ru@HD",FON TV (1080p)
 https://fontvlive.mediacdn.ru/stream/fontv/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Gorodskoytelekanal.ru@SD",Gorodskoy telekanal (720p)
-https://gtk.tv/hls/gtyar.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Groznyj.ru@SD",Groznyj (720p)
 https://balancer.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/2/720-3.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="GulliGirl.ru@SD",Gulli Girl (576p)
-https://live-3.otcnet.ru/GulliGirl/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Home4K.ru@SD",Home 4K
 http://88.212.7.14/live/test_home_uhd_tizen/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="HorosheeKino.ru@SD",Horoshee Kino (720p)
 https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="IllusionPlus.ru@SD",Illusion+ (576p)
-http://176.118.197.101/Illuzion+/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="IndiyskoyeKino.ru@SD",Indiyskoye Kino (576p)
 http://185.121.1.163:8083/IndiyskoeKino/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="IndiyskoyeKino.ru@SD",Indiyskoye Kino (576p)
 http://188.113.190.12/329/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Istoki.ru@SD",Istoki (1080p)
 https://istoki.tv/live/stream1/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="KHL.ru@SD",KHL (576p)
-http://176.118.197.101/KHL/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Kineko.ru@SD",Kineko (576p)
 http://185.121.1.163:8083/Kineko/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Kino24.ru@SD",Kino 24 (720p)
-http://sirius.greenhosting.ru/Kino24Ru/video.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="KinoTV.ru@SD",Kino TV (576p)
 http://185.121.1.163:8083/KinoTV/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="KinoTV.ru@HD",Kino TV HD (1080p)
-http://176.118.197.101/KinoTvHD/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Kinoman.ru@SD",Kinoman (576p)
 http://185.121.1.163:8083/Kinoman/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Kinomix.ru@SD",Kinomix (576p)
@@ -818,32 +653,20 @@ https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv
 http://185.121.1.163:8083/Kinouzhas/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="KlukvaTV.ru@SD",Klukva TV (1080p)
 https://klukva.mediacdn.ru/cdn/klukva/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Komedia.ru@SD",Komedia (576p)
-http://176.118.197.101/Komediya/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="KongressTV.ru@SD",Kongress TV (1080p)
 https://live-3.otcnet.ru/congresstv/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="KongressTV.ru@SD",Kongress TV (1080p)
-https://stitch.teletarget.ru/api/v1/hls/504/158/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Kuban24.ru@MaikopskoyeTelevidenie",Kuban 24 (480p) [Geo-blocked]
 http://dmi3y-tv.online/hls/zabava/region/MAYK/CH_MAYKOP.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="KulinarTV.ru@SD",Kulinar TV (576p)
 https://api.alpaca.t62a.com/hls/9110/stream0.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="KVNTV.ru@SD",KVN TV (576p)
-https://fs.uplink.kz/kvn_tv/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Rusia" tvg-id="Maidan.ru@SD",Maidan (720p)
 https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="MatchPremier.ru@SD",Match! Premier (576p)
 http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="MatchStrana.ru@SD",Match! Strana (576p)
-http://ukr.ukrainske.tv/134/keytvainua/video.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="MatchUltra.ru@4K",Match! Ultra (576p)
 http://45.132.87.69:8080/match/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="MatchUltra.ru@4K",Match! Ultra (576p)
 http://tv.tuva.ru/machtv/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="MCMTop.ru@SD",MCM Top (576p)
-http://46.32.176.50/mcmtop/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="MiniDisco.ru@SD",Mini Disco (720p) [Geo-blocked]
-https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff1c3190affe00013a80ac/720p.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Ministerstvoidey.ru@SD",Ministerstvo idey (1080p)
 https://live-minidey.cdnvideo.ru/minidey-srt/minidey/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Mir.ru@SD",Mir (576p)
@@ -854,70 +677,30 @@ https://tvcdn01.oktv.kz/tv/mir/index.m3u8
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Mir.ru@Kazakhstan",Mir Kazakhstan (576p)
 http://tvcdn01.esilnet.kz/tv/mir/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="MirSeriala.ru@SD",Mir Seriala (576p)
-http://176.118.197.101/MirSeriala/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="MosfilmGoldCollection.ru@SD",Mosfilm Gold Collection (576p)
-http://31.222.235.15/mosfilm/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="MosfilmGoldCollection.ru@SD",Mosfilm Gold Collection (576p)
 http://185.121.1.163:8083/Mosfilm/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Moskva24.ru@SD",Moskva 24 (1080p)
-https://stream.smotrim.ru/hls/givc8/playlist.m3u8?entity=channel&id=798&sign=37881ef2e289f062ceff0dca6c24dc58
-#EXTINF:-1 group-title="Rusia" tvg-id="Moskva24.ru@SD",Moskva 24 (720p)
-https://stream.smotrim.ru/hls2/givc9/playlist_4.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Moskva24.ru@SD",Moskva 24 (576p)
-https://stream.smotrim.ru/hls2/moscow_24/playlist_3.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="MoskvaDoveriye.ru@SD",Moskva. Doveriye (576p)
-https://stream.smotrim.ru/hls2/doverie/playlist_3.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Moymir.ru@SD",Moy mir (720p)
 https://moymir.ru/hls/onair.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="MuzTV.ru@SD",Muz-TV (576p)
-http://46.32.176.50/muztv/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="MuzTV.ru@SD",Muz-TV (576p)
-http://185.71.81.6:8080/20/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="MuzTV.ru@SD",Muz-TV (576p)
 http://185.121.1.163:8083/MUZTV/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Muzhskoekino.ru@SD",Muzhskoe kino (576p)
 http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Muzhskoy.ru@HD",Muzhskoy HD (1080p)
 https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="MuzykaPervogo.ru@SD",Muzyka Pervogo (576p)
-http://88.212.15.50/live/test_muzyka_pervogo/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Nano.ru@HD",Nano HD (1080p)
-http://185.23.80.23:8080/NANO_HD/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="NashaTema.ru@SD",Nasha Tema (1080p)
 https://fonbet.mediacdn.ru/live/nashatema/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="NasheNovoeKino.ru@SD",Nashe Novoe Kino (576p)
 http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="NationalGeographic.ru@SD",National Geographic (1080p)
-http://dtv.vol.net.ua/National_Geographic-HD/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="NationalGeographicWild.ru@HD",National Geographic Wild HD
-http://178.76.68.60:7442/50/mpegts
-#EXTINF:-1 group-title="Rusia" tvg-id="Nevskiy.ru@SD",Nevskiy (1080p)
-https://cdn-dvr.ntv.ru/Nevskiy/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Nostalgia.ru@SD",Nostalgia (576p)
-http://176.118.197.101/Nostalgiya/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="NovorossiyaTV.ru@SD",Novorossiya TV (1080p) [Geo-blocked]
 http://31.131.139.253:9002/novoros/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="NST.ru@SD",NST (576p)
 https://vod.tuva.ru/nst/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="NTV.ru@SD",NTV (576p)
-http://176.118.197.101/NTV/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="NTV.ru@HD",NTV HD (1080p)
 https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?e=2077050299&s=HSWg81JrQ3OqmwuWkEIDAQ&scheme=https
-#EXTINF:-1 group-title="Rusia" tvg-id="NTV.ru@HD",NTV HD (1080p)
-https://cdn-dvr.ntv.ru/ntv0_hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="NTV.ru@SD",NTV SD (576p)
-http://45.153.24.78/NTV/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="NTV.ru@SD",NTV SD (576p)
-https://cdn.ntv.ru/ntv-spb/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="NTVSledstviyeveli.ru@SD",NTV Sledstviye veli (1080p) [Geo-blocked]
 https://mhd116.iptv2022.com/x/t4hRFz1R89Q6kjp3CL3WVQ,1792610109/streaming/sledstvie_veli_hd/324/1/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="NTVVitrina.ru@SD",NTV Vitrina (720p)
-https://cdn.ntv.ru/vitrina/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="NTVHit.ru@SD",NTV-Hit (576p)
 http://178.134.1.158:8081/ntvhit/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="O.ru@International",O! International (720p)
-http://88.212.15.50/live/test_telekanal_o/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Okhotairybalka.ru@SD",Okhota i rybalka (576p)
 http://185.121.1.163:8083/OhotaRybalka/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Oplot2.ru@SD",Oplot 2 (720p) [Geo-blocked]
@@ -926,18 +709,6 @@ http://91.224.16.9:7779/Oplot_2/index.m3u8
 http://31.131.139.253:9002/oplot_hd/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="OplotTV.ru@Khartsyzsk",Oplot TV (1080p) [Geo-blocked]
 http://31.131.141.195:8000/play/a006/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Patriot.ru@SD",Patriot (720p)
-https://stream.smotrim.ru/hls2/static/playlist_4.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Perviyotdel.ru@SD",Perviy otdel (1080p)
-https://cdn-dvr.ntv.ru/Perviy_otdel/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Pes.ru@SD",Pes (1080p)
-https://cdn-dvr.ntv.ru/Pes/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Poehali.ru@SD",Poehali! (576p)
-http://88.212.15.50/live/test_poehali/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="ProBusiness.ru@SD",Pro Business (720p)
-https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="ProLyubov.ru@SD",Pro Lyubov (1080p)
-http://hls127.freeott.top:8080/ProLubovHD/video.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Prodvizhenie.ru@SD",Prodvizhenie (1080p)
 https://streaming.astrakhan.ru/proastrakhanhd/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Prodvizhenie.ru@SD",Prodvizhenie (576p)
@@ -946,32 +717,12 @@ http://origin5.mediacdn.ru/live/prodvizhenie_new/index.m3u8
 http://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Radio1.ru@SD",Radio 1 (720p) [Geo-blocked]
 https://stream.radio1.ru/memfs/49dee7fe-77ba-4e6b-8cdc-fa840535b242.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RadioRossii.ru@HD",Radio Rossii (720p)
-https://stream.smotrim.ru/hls2/radio_rus/playlist_4.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RadostMoya.ru@SD",Radost Moya (576p)
-http://31.148.48.15/Radost_moya/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="RadostMoya.ru@SD",Radost Moya (576p)
 https://radm.mediacdn.ru/cdn/radost/playlist_sdhigh.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RBKTV.ru@SD",RBK-TV (576p)
-http://176.118.197.101/RBK/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RENTV.ru@SD",REN TV (576p)
-http://31.148.48.15/REN-TV/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="RENTV.ru@SD",REN TV (576p)
 http://185.23.80.23:8080/REN/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Retro.ru@SD",Retro (576p)
-http://176.118.197.101/Retro/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Rossiya1Vainah.ru@SD",Rossiya 1 Vainah (576i)
-#EXTVLCOPT:http-referrer=https://gtrkvainah.ru/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 OPR/130.0.0.0 (Edition std-2)
 https://live.chechensoft.ru/vainahtv/ngrp:vaynahtv_all/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RT.ru@SD",RT (720p)
-http://212.5.144.156:8080/rt/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RTBalkan.ru@SD",RT Balkan (1080p)
-https://rt-srb.rttv.com/dvr/rtbalkan/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RTBalkan.ru@SD",RT Balkan (1080p)
-https://rt-srb.rttv.com/live/rtbalkan/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RTenEspanol.ru@SD",RT en Espanol (1080p)
-http://168.196.127.137:6001/play/a0a9/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="RTenEspanol.ru@SD",RT en Espanol (720p)
 https://live-evg10.tv360.bitel.com.pe/bitel/rt/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="RTenEspanol.ru@SD",RT en Espanol (576p)
@@ -979,203 +730,59 @@ https://streaming.thestream.cyou/live/46.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="RTenEspanol.ru@SD",RT en Espanol (576p)
 https://streamtv.onliv3.online:1936/exito-tv/exito-tv/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="RT.ru@HD",RT HD (1080p)
-http://31.148.48.15/RT_HD/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RT.ru@HD",RT HD (1080p)
 http://186.33.57.100:8000/play/a2sl/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="RT.ru@HD",RT HD (1080p)
 https://wisewatchoott.wiseplayout.com/RT/master.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="RTGint.ru@SD",RTG int.
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a0bw
-#EXTINF:-1 group-title="Rusia" tvg-id="RTVi.ru@SD",RTVi (576p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://shift03.isp.bg/RTVi/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RTVi.ru@SD",RTVi (450p) [Geo-blocked]
-https://s70378.cdn.ngenix.net/rtvi/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="RUTV.ru@SD",RU.TV (1080p)
 https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https
 #EXTINF:-1 group-title="Rusia" tvg-id="RUTV.ru@SD",RU.TV (576p)
 http://185.121.1.163:8083/RuTV/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RUTVKids.ru@SD",RU.TV Kids (720p)
-https://rutvkids.ru/live/efir/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Russia-1 (1080p)
 http://edge02.cdn.omxx.net/live/ru/ru/unit/rossiya_1_hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@Plus1",Russia-1 +1 (1080p)
-https://stream.smotrim.ru/hls2/russia1_plus1/playlist_5.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@Plus2",Russia-1 +2 (1080p)
-https://stream.smotrim.ru/hls2/russia1_plus2/playlist_5.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@Plus3",Russia-1 +3 (1080p)
-https://stream.smotrim.ru/hls2/russia1_plus3/playlist_5.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@Plus4",Russia-1 +4 (1080p)
-https://stream.smotrim.ru/hls2/russia1_plus4/playlist_5.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@Plus5",Russia-1 +5 (1080p)
-https://stream.smotrim.ru/hls2/russia1_plus5/playlist_5.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@Plus6",Russia-1 +6 (1080p)
-https://stream.smotrim.ru/hls2/russia1_plus6/playlist_5.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@Plus7",Russia-1 +7 (1080p)
-https://stream.smotrim.ru/hls2/russia1_plus7/playlist_5.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@Plus8",Russia-1 +8 (1080p)
-https://stream.smotrim.ru/hls2/russia1_plus8/playlist_5.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@Plus9",Russia-1 +9 (1080p)
-https://stream.smotrim.ru/hls2/russia1_plus9/playlist_5.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Russia-1 HD (1080p)
-http://176.118.197.101/RossiyaHD/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Russia-1 HD (1080p)
-https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Russia-1 HD (1080p)
-https://stream.smotrim.ru/hls2/russia_hd/playlist_6.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Russia-1 SD (576p)
-http://109.207.243.18/2/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Russia-24 (1080p)
-https://stream.smotrim.ru/hls2/givc11_hd/playlist_4.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Russia-24 (720p)
-https://stream.smotrim.ru/hls2/russia24nl_smotrim/playlist_5.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Russia-24 (576p)
-http://176.118.197.101/Rossiya24/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Russia-24 (576p)
-https://stream.smotrim.ru/hls2/russia24_int/playlist_3.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Russia-24
-http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIA24_INT.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@HD",Russia-24 HD (1080p)
-http://77.232.131.211/Rossiya24/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@HD",Russia-24 HD (1080p)
-https://live.smotrim.ru/vgtrk/0/russia24-hd/1080p.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@HD",Russia-24 HD (1080p)
-https://live.smotrim.ru/vgtrk/0/russia24-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@HD",Russia-24 HD (1080p)
-https://stream.smotrim.ru/hls2/russia24_hd/playlist_5.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RussiaK.ru@Plus2",Russia-K +2 (1080p)
-https://stream.smotrim.ru/hls2/russia_k_dubl1/playlist_5.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RussiaK.ru@Plus4",Russia-K +4 (1080p)
-https://stream.smotrim.ru/hls2/russia_k_dubl2/playlist_5.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RussiaK.ru@Plus7",Russia-K +7 (1080p)
-https://stream.smotrim.ru/hls2/russia_k_dubl3/playlist_5.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RussiaK.ru@HD",Russia-K HD (1080p)
-https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RussiaK.ru@HD",Russia-K HD (1080p)
-https://stream.smotrim.ru/hls2/russia_k/playlist_5.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russkiyroman.ru@SD",Russkiy roman (576p)
-https://vod.tuva.ru/rusroman/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="SanktPeterburg.ru@HD",Sankt-Peterburg HD (720p)
-https://stream.smotrim.ru/hls2/ext_spbtv/playlist_5.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Saphire.ru@SD",Saphire (1080p)
-http://77.232.131.211/Sapfir/manifest.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="ShansonTV.ru@SD",Shanson TV (576p)
 http://catchup.videoline.ru/shanson/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="ShansonTV.ru@SD",Shanson TV (576p) [Geo-blocked]
 https://streaming.thestream.cyou/live/7009.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Shef.ru@SD",Shef (1080p)
-https://cdn-dvr.ntv.ru/Shef/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="ShoppingLive.ru@SD",Shopping Live (720p)
 https://nonmirya7cc.a.trbcdn.net/livemaster/tzrz5_sazlypl5ot.smil/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="ShoppingLive.ru@SD",Shopping Live (576p) [Not 24/7]
 http://serv30.vintera.tv:8081/shoppinglive/shoppinglive_stream/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Skorayapomoshch.ru@SD",Skoraya pomoshch (1080p)
-https://cdn-dvr.ntv.ru/Skoraja_pomosh/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="SmileTV.ru@HD",Smile TV (720p)
 https://5d23269b3ec0c.streamlock.net/WEB_Smilik/ngrp:Smilik.stream-adaptive/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Smotrim100Detskoe.ru@SD",Smotrim 100% Detskoe (1080p)
-https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Smotrim100Detskoe.ru@SD",Smotrim 100% Detskoe (720p)
-https://stream.smotrim.ru/hls/fasttv05/playlist_3.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Smotrim100Fakty.ru@SD",Smotrim 100% Fakty (1080p)
-https://stream.smotrim.ru/hls2/fasttv06/playlist_3.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Smotrim100Fakty.ru@SD",Smotrim 100% Fakty (720p)
-https://stream.smotrim.ru/hls/fasttv06/playlist_3.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Smotrim100Gorkogo.ru@SD",Smotrim 100% Gorkogo (1080p)
-https://stream.smotrim.ru/hls2/fasttv07/playlist_3.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Smotrim100k1.ru@SD",Smotrim 100% k 1 (1080p)
-https://stream.smotrim.ru/hls2/fasttv08/playlist_2.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Smotrim100Klassika.ru@SD",Smotrim 100% Klassika (1080p)
-https://stream.smotrim.ru/hls2/fasttv03/playlist_3.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Smotrim100Klassika.ru@SD",Smotrim 100% Klassika (720p)
-https://stream.smotrim.ru/hls/fasttv03/playlist_3.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Smotrim100Lyubov.ru@SD",Smotrim 100% Lyubov (1080p)
-https://stream.smotrim.ru/hls2/fasttv01/playlist_2.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Smotrim100Lyubov.ru@SD",Smotrim 100% Lyubov (720p)
-https://stream.smotrim.ru/hls/fasttv01/playlist_2.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Smotrim100Muzhskoe.ru@SD",Smotrim 100% Muzhskoe (1080p)
-https://stream.smotrim.ru/hls2/fasttv02/playlist_3.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Smotrim100Muzhskoe.ru@SD",Smotrim 100% Muzhskoe (720p)
-https://stream.smotrim.ru/hls/fasttv02/playlist_3.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Smotrim100Prazdnik.ru@SD",Smotrim 100% Prazdnik (1080p)
-https://stream.smotrim.ru/hls2/fasttv04/playlist_3.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Smotrim100Prazdnik.ru@SD",Smotrim 100% Prazdnik (720p)
-https://stream.smotrim.ru/hls/fasttv04/playlist_3.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Smotrim100Serial.ru@SD",Smotrim 100% Serial (1080p)
-https://stream.smotrim.ru/hls3/fasttv10/playlist_1.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Smotrim100Talkshow.ru@SD",Smotrim 100% Talk-show (1080p)
-https://stream.smotrim.ru/hls2/fasttv09/playlist_3.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="SochiLive.ru@HD",Sochi Live HD (720p) [Not 24/7]
 http://serv30.vintera.tv:8081/sochi/sochi_stream/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Solnce.ru@SD",Solnce (576p)
-http://31.148.48.15/Solnce/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Solnce.ru@SD",Solnce (576p)
-http://46.32.176.50/solnce/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Solnce.ru@SD",Solnce (576p)
 http://217.114.191.150/Solnce/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Solnce.ru@SD",Solnce (576p)
 https://tv.mediacdn.ru/live/solntse/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="SolovyovLive.ru@SD",Solovyov Live (1080p)
-https://stream.smotrim.ru/hls2/solovievlive/playlist_6.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="SONGTVRussia.ru@SD",SONGTV Russia
-https://songtv.hls.iptvdc.com/web-russia/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Soyuzny.ru@SD",Soyuzny (576p)
-https://souzny.mediacdn.ru/cdn/souzny/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Spas.ru@SD",Spas (576p)
-https://tvspas.mediacdn.ru/cdn/spas/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Sportivnyy.ru@SD",Sportivnyy (1080p)
 https://live-3.otcnet.ru/sportivny/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="StarCinema.ru@SD",Star Cinema
 https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="StarFamily.ru@SD",Star Family (1080p)
 https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="STARTAir.ru@SD",START Air (1080p)
-http://176.118.197.101/START_AIR/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="STS.ru@SD",STS (576p)
-http://176.118.197.101/CTC/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="STS.ru@SD",STS (576p)
 http://tshift-1.telecoma.tv/sts/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="STS.ru@SD",STS SD (576p)
-http://45.153.24.78/STS/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Subbota.ru@SD",Subbota! (1080p)
 https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?e=2066519758&s=dmUf6BUQzDBTwtQOseAfog&scheme=https
-#EXTINF:-1 group-title="Rusia" tvg-id="Subbota.ru@SD",Subbota! (576p)
-http://217.114.191.150/Subbota/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Subbota.ru@SD",Subbota! SD (576p)
-http://46.32.176.50/subbota/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="SuperGeroi.ru@SD",SuperGeroi (1080p)
-http://31.148.48.15/Malish_TV/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="SuperGeroi.ru@SD",SuperGeroi (576p)
 http://109.94.1.3:8080/132/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Svoboda.ru@SD",Svoboda
-http://88.212.15.50/live/svoboda/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="T24.ru@SD",T24 (576p)
 http://178.134.1.158:8081/t24/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Telecafe.ru@SD",Telecafe (576p)
-http://88.212.15.50/live/test_telecafe_tv/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="TeleDom.ru@SD",TeleDom
 https://iam-profi.ru/hls-live/livepkgr/_definst_/liveevent/td720.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="TheExplorers.ru@SD",The Explorers (1080p)
 https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/manifest.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="TiJi.ru@SD",TiJi (576p)
-https://live-3.otcnet.ru/Tiji/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="TNT.ru@SD",TNT (576p)
-http://176.118.197.101/THT/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="TNT.ru@SD",TNT (576p)
 https://streaming.thestream.cyou/live/38-req_offset_28000000-req_window_0k_v5.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="TNT4.ru@SD",TNT4 (576p)
-http://176.118.197.101/TNT4/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="TNT.ru@HD",TNT HD (1080p)
-http://45.153.24.78/TNT/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="TNVTatarstan.ru@SD",TNV-Tatarstan (720p)
 https://user91229.clients-cdnnow.ru/hls/user91229_1.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Tonus.ru@SD",Tonus (576p)
 http://194.143.148.28:8080/Mir24/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Tooku.ru@SD",Tooku (1080p)
 http://live-saha.cdnvideo.ru/saha/tooky/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="TravelPlusAdventure.ru@HD",Travel+Adventure HD (1080p)
-http://77.232.131.211/TravelAdventureHD/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="TsargradTV.ru@SD",Tsargrad TV (1080p) [Geo-blocked]
 https://bl.rutube.ru/livestream/91815da4edb167b5bd617bae490e57da/index.m3u8?e=2070278263&s=is_mLq_kjPYLsOJ4qj85tw&scheme=https
 #EXTINF:-1 group-title="Rusia" tvg-id="TV21.ru@SD",TV 21 (576p)
@@ -1186,14 +793,8 @@ http://213.91.179.28:8000/play/a0bx
 http://185.23.80.23:8080/TVBRICS/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="TVCentr.ru@SD",TV Centr (576p)
 https://fs.uplink.kz/tvc/mono.m3u8?token=onlinetv
-#EXTINF:-1 group-title="Rusia" tvg-id="TVCentr.ru@SD",TV Centr (576p)
-https://stitch.teletarget.ru/vintera/tvcsd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="TVCentr.ru@SD",TV Centr SD (576p)
-http://185.71.81.6:8080/10/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="TVPRO.ru@SD",TV PRO
 http://rtmp.tvpro-online.ru/hls/ch1.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="TV3.ru@SD",TV-3 (576p)
-http://176.118.197.101/TB3/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="U.ru@SD",U (720p)
 https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?e=2066519758&s=9cPc1rCGu6M932eqrifRhQ&scheme=https
 #EXTINF:-1 group-title="Rusia" tvg-id="U.ru@SD",U (576p)
@@ -1204,26 +805,6 @@ https://cdn.universmotri.ru/live/smil:univer.smil/playlist.m3u8
 https://cdn.universmotri.ru/live/smil:mbr.smil/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="UnknownRussia.ru@HD",Unknown Russia HD (1080p)
 http://185.23.80.23:8080/NeizvestnayaRossia/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="VelvetEuropeanMovies.ru@HD",Velvet. European Movies (1080p)
-https://cdn.rostelekom-tv.xyz/live/LQ3j0n7j0Kq4OQm8.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="VelvetGoldenCollection.ru@HD",Velvet. Golden Collection (1080p)
-https://cdn.rostelekom-tv.xyz/live/v804qFZr0QVQ1s9Z.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="VelvetMentovskiyeSerialy.ru@HD",Velvet. Mentovskiye Serialy (1080p)
-https://cdn.rostelekom-tv.xyz/live/tWQ0ge9rspBQhRst.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="VelvetScary.ru@HD",Velvet. Scary (1080p)
-https://cdn.rostelekom-tv.xyz/live/NImhIFLevxCbtcP-.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="VelvetSeriesHits.ru@HD",Velvet. Series Hits (1080p)
-https://cdn.rostelekom-tv.xyz/live/DeWr3Sgw1Aj2lJd0.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="VelvetSovetskoeKino.ru@HD",Velvet. Sovetskoe Kino (1080p)
-https://cdn.rostelekom-tv.xyz/live/nF4sFCa49nFPHSF_.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="VelvetSvaty.ru@HD",Velvet. Svaty (1080p)
-https://cdn.rostelekom-tv.xyz/live/HSxyMqDlSVR54UTN.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="VelvetWorldSeries.ru@HD",Velvet. World Series (1080p)
-https://cdn.rostelekom-tv.xyz/live/2RR44py-yGlIWQIp.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Verba.ru@SD",Verba (720p) [Geo-blocked]
-https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff0d0f81d78600017e02c1/720p.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="VestiFM.ru@HD",Vesti FM (720p)
-https://stream.smotrim.ru/hls2/vesti_fm/playlist_4.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="vijuTV1000.ru@SD",viju TV1000 (576p)
 http://185.121.1.163:8083/TV1000/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="vijuTV1000action.ru@HD",viju TV1000 action HD (1080p)
@@ -1234,20 +815,14 @@ http://185.121.1.163:8083/TV1000RusskoeKino/index.m3u8
 https://live-11cinema.cdnvideo.ru/11cinema/11cinema/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="VIVARussia.ru@SD",VIVA Russia (1080p)
 https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="VIVARussia.ru@SD",VIVA Russia
-https://live20.bozztv.com/akamaissh101/ssh101/vivarussia/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Vkus.ru@SD",Vkus (576p)
 http://178.134.1.158:8081/vkus/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="VmesteRF.ru@SD",Vmeste-RF (576p) [Geo-blocked]
 https://streaming.thestream.cyou/live/7006.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Volleyball.ru@SD",Volleyball (1080p)
 https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Vremya.ru@SD",Vremya (576p)
-http://88.212.15.50/live/test_vremya/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="ZagorodnayaZhizn.ru@SD",Zagorodnaya Zhizn (576p)
 http://185.57.68.33/40/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Zvezda.ru@SD",Zvezda (1080p)
-http://51.158.144.33:2021/zvezda/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Zvezda.ru@HD",Zvezda HD (1080p) [Not 24/7]
 https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="AISTTV.ru@SD",Аист ТВ (1080p)
@@ -1256,8 +831,6 @@ http://live2-aisttv.cdnvideo.ru/aisttv2/aisttv.sdp/playlist.m3u8
 http://serv25.vintera.tv:8081/test/aris/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Astrahan24.ru@SD",Астрахань 24 (720p)
 https://streaming.astrakhan.ru/astrakhan24/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="AstrahanRuSport.ru@SD",Астрахань.Ru Sport (720p)
-https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="AstrahanRuTV.ru@SD",Астрахань.Ru TV (480p)
 https://streaming.astrakhan.ru/astrakhanrulivehd/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Belgorod24.ru@SD",Белгород 24 (1080p)
@@ -1266,8 +839,6 @@ https://belnovosti.cdn.easyhoster.ru:8443/stream.m3u8
 http://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="BST.ru@SD",БСТ 24 (Братск) (1080p)
 http://bst.bratsk.ru/hls/bst2/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Vera24.ru@SD",Вера 24
-https://5f05e059699ae.streamlock.net/WEB_Vera24/ngrp:Vera24.stream-adaptive/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Vetta24.ru@SD",Ветта 24 (Пермь) (576p) [Not 24/7]
 http://serv24.vintera.tv:8081/vetta/vetta_office/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Volga.ru@SD",Волга (HD)
@@ -1288,26 +859,8 @@ https://vod.tuva.ru/kinotv/index.m3u8
 http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="RedLine.ru@SD",Красная линия (288p)
 http://s55766.cdn.ngenix.net/s55766-media-origin/rline_low/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Crimea24.ru@SD",Крым 24
-https://cdn.1tvcrimea.ru/24tvcrimea.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="LDPRTV.ru@SD",ЛДПР ТВ (1080p)
-http://46.46.143.222:1935/live/mp4:ldpr.stream/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="LDPRTV.ru@SD",ЛДПР ТВ (720p)
-http://46.46.143.222:1935/live/mp4:ldpr.stream_720p/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="LDPRTV.ru@SD",ЛДПР ТВ (480p)
-http://46.46.143.222:1935/live/mp4:ldpr.stream_480p/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Legendarnyy24.ru@SD",Легендарный 24
-https://sevas.1tvcrimea.ru/legendarniy24.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Millet.ru@SD",Миллет (720p)
-https://live1.1tvcrimea.ru/milletlive.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Mir24.ru@SD",Мир 24 (1080p)
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Mir.ru@Plus2",Мир +2 (540p) [Not 24/7]
-http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv2_2500/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Mir.ru@Plus4",Мир +4 (540p) [Not 24/7]
-http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv3_2500/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Mir.ru@Plus7",Мир +7 (540p)
-http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv7_2500/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="MirBelogorya.ru@SD",Мир Белагорья (720p) [Geo-blocked]
 http://mirbelogorya.ru:8080/mirbelogorya/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="MirBelogorya.ru@SD",Мир Белогорья (720p) [Geo-blocked]
@@ -1338,40 +891,20 @@ https://peqk71plnjy.a.trbcdn.net/livemaster/w4kz7pki62_nts_tv/playlist.m3u8
 http://osnmedia.servicecdn.ru/streams/17603_88089/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="OtkritiymirZdorove.ru@SD",Открытый мир. Здоровье (576p)
 https://v4.proofix.ru/0mir/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="PerviyKrymskiy.ru@SD",Первый Крымский (720p)
-https://live1.1tvcrimea.ru/1tvcrimea.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Prima.ru@SD",Прима (1080p)
 https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Prima/hls/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Friday.ru@SD",Пятница! (576p)
 https://vod.tuva.ru/friday/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="GovoritMoskva.ru@SD",Радио Говорит Москва (Веб-камера) (720p)
-https://video.govoritmoskva.ru/rufm/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RadioShanson.ru@SD",Радио Шансон (720p) [Not 24/7]
-http://chanson-video.hostingradio.ru:8080/hls/chansonabr/live.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RBKTV.ru@SD",РБК (576p)
-https://uiptv.do.am/1ufc/701293058/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RBKTV.ru@SD",РБК (560p)
-http://92.50.128.180/utv/1358/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="RBKTV.ru@SD",РБК (СПБ) (576p)
 https://online-video.rbc.ru/spb/rbctv_spb.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="RBKTV.ru@SD",РБК-ТВ (1080p)
 http://online-video.rbc.ru/online2/rbctv.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RZDTV.ru@SD",РЖД ТВ (1080p) [Geo-blocked]
-http://hls.tva.cdnvideo.ru/tva/tvahd.sdp/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RZDTV.ru@SD",РЖД ТВ (360p) [Geo-blocked]
-http://hls.tva.cdnvideo.ru/tva/tva.sdp/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (576p) [Not 24/7]
-https://uiptv.do.am/1ufc/000000006/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="S1.ru@SD",С1 (Сургут) (1080p) [Not 24/7]
 https://sitv.ru/hls/stv.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="SamaraGIS.ru@SD",Самара ГИС (1080p) [Not 24/7]
 https://tv.samaragis.ru/new/new/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Sever.ru@SD",Север (Нарьян-Мар) (1080p)
 https://2vko9pchwon.a.trbcdn.net/livemaster/8ilgc_cw63ucn03p.smil/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Simferopol24.ru@SD",Симферополь 24
-https://simf.1tvcrimea.ru/simferopol24.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="SmileTV.ru@HD",Смайл ТВ
-https://5f05e059699ae.streamlock.net/WEB_Smilik/ngrp:Smilik.stream-adaptive/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Solnce.ru@SD",Солнце (576p)
 http://tv.mediacdn.ru/live/solntse/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Sochi24.ru@SD",Сочи 24 HD (720p)
@@ -1380,12 +913,8 @@ http://serv30.vintera.tv:8081/sochi/sochi24_tv/playlist.m3u8
 https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="StranaFM.ru@SD",Страна FM (720p) [Not 24/7]
 http://live.stranafm.cdnvideo.ru/stranafm/stranafm_hd.sdp/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Tamyr.ru@SD",Тамыр (Уфа)
-https://bstonline.mediacdn.ru/cdn/tamyr/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="TVCentr.ru@SD",ТВ Центр (480p)
 https://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221.smil/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="TVK.ru@SD",ТВК 24 (576p)
-https://air.tvk6.ru/tvk24/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="TvoeTV.ru@SD",Твое TV HD (1080p)
 http://tvoetv.space:8080/tvoetv/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="TvoyeTVYumor.ru@SD",Твое ТВ Юмор (1080p)
@@ -1404,28 +933,16 @@ http://live-tolknews.cdnvideo.ru/tolknews/stream/playlist.m3u8
 https://hls.tv.3angels.ru/stream.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="HuzurTV.ru@SD",Хузур ТВ (1080p) [Not 24/7]
 https://hls-mycdn08724960135.cdnvideo.ru/mycdn08724960135/stream1/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="ShansonTV.ru@SD",Шансон ТВ (576p) [Geo-blocked]
-https://uiptv.do.am/1ufc/602079679/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="ShansonTV.ru@SD",Шансон ТВ (512p) [Geo-blocked]
 http://hls.shansontv.cdnvideo.ru/shansontv/shansontv.sdp/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="ShchyolkovskoeTV.ru@SD",Щёлковское ТВ (576p) [Not 24/7]
 http://stream0.tv41.ru/live.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Yuvelirochka.ru@SD",Ювелирочка ТВ (576p)
 https://live-uvelirochka.cdnvideo.ru/uvelirochka/uvelirochka_720p3/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="15PlusMusic.ru@HD",15+ Music (1080p)
-https://live.15plusmg.ru/memfs/ce3366b1-bf25-4e24-96bb-1adf0d44bd3d.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="alphaCinema.ru@HD",alpha Cinema (1080p)
-https://live.15plusmg.ru/memfs/b389173a-df4e-4171-8904-e249893e71eb.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Channel12.ru@SD",12 канал (1080p)
 https://12channel.bonus-tv.ru/cdn/12channel/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Channel12.ru@SD",12 канал (1080p)
 https://12channel.bonus-tv.ru/cdn/12channel_blackout/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="ArirangTV.kr@World",Arirang (576p)
-https://cdn-01.bonus-tv.ru/arirang_edge/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="",FON Music (1080p)
-https://cdn-01.bonus-tv.ru/tntmusic/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Leomax24.ru@SD",Leomax 24 (1080p)
-https://tvshops.bonus-tv.ru/cdn/shop24/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Zvezda.ru@HD",Zvezda HD (1080p)
 https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="ZvezdaPlus.ru@HD",Zvezda Plus HD (1080p)
@@ -1436,8 +953,6 @@ https://live.mediacdn.ru/sr1/arhis24/playlist.m3u8
 https://bsttv.bonus-tv.ru/cdn/bst/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Dagestan.ru@SD",Дагестан (1080p)
 https://dagestan.mediacdn.ru/cdn/dagestan/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Don24.ru@SD",Дон 24 (1080p)
-https://donmedia.bonus-tv.ru/cdn/donmedia/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Ingushetia.ru@SD",Ингушетия ТВ (1080p)
 https://ingushetia.mediacdn.ru/cdn/ingushetia/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="KrikTV.ru@SD",КРИК-ТВ (Екатеринбург) (1080p)
@@ -1446,8 +961,6 @@ http://cdn-01.bonus-tv.ru/kriktv_edge/playlist.m3u8
 https://bsttv.bonus-tv.ru/cdn/kurai/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Magnat.ru@SD",Магнат ТВ (1080p)
 https://s1.tv-nano.com/Magnat_HD_5119705/video.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="OsetiyaIryston.ru@SD",Осетия Ирыстон (1080p)
-https://osir.mediacdn.ru/cdn/osetia/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="YaPervyy.ru@HD",Первый Ярославский (1080p)
 https://yaroslavl.mediacdn.ru/cdn/pervyaroslavsk/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Prosveshchenie.ru@SD",Просвещение (540p) [Geo-blocked]
@@ -1458,24 +971,12 @@ https://radm.mediacdn.ru/cdn/radost/playlist.m3u8
 https://bsttv.bonus-tv.ru/cdn/salyam/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="SvoyoTV.ru@SD",Своё ТВ (Ставрополь) (1080p)
 https://svoetv.mediacdn.ru/cdn/svoetv/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="StartTriumf.ru@SD",СТАРТ Триумф (1080p)
-https://bl.webcaster.pro/media/playlist/free_fe8dc1b768a84b8b0333db826471f17e_hd/33_85479982/1080p/8666c3e935faf6ef47ffd601e8e48868/4821408969.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="StranaFM.ru@SD",Страна ФМ (720p)
 https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Tamyr.ru@SD",Тамыр (Уфа) (576p)
-https://bsttv.bonus-tv.ru/cdn/tamyr/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="TelekanalKrasnodar.ru@HD",Телеканал Краснодар (576p)
-https://krasnodar.mediacdn.ru/live/cdn/krasnodar/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="TNVPlanet.ru@SD",ТНВ-Планета (Казань) (576p)
 https://planeta.mediacdn.ru/cdn/tnvplanet/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="ShansonTV.ru@SD",Шансон ТВ (512p)
 https://hls-shansontv.cdnvideo.ru/shansontv/smil:shansontv.smil/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="U.ru@SD",Ю (720p)
-https://cdn-01.bonus-tv.ru/u/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="VitalDrive.ru@HD",VITAL Drive
-https://autopilot.catcast.tv/content/37909/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="VitalDrive.ru@HD",VITAL Drive
-https://tv.a21network.ru/stream/37909/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Kino1.ru@International",Кино 1 International [Not 24/7]
 http://kino-1.catcast.tv/content/38617/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Kino1.ru@International",Кино 1 International [Not 24/7]
@@ -1486,723 +987,70 @@ https://kino-1.catcast.tv/content/37745/index.m3u8
 https://kino-1.catcast.tv/content/37742/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="MuzykaKino.ru@International",Музыка Кино International [Not 24/7]
 https://kino-1.catcast.tv/content/37739/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="CityEdenPlay.ru@HD",Сити Эдем Play Христианский Музыкальный [Not 24/7]
-https://cityeden.catcast.tv/content/34100/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="CityEdenAutoGid.ru@HD",Сити Эдем АвтоГид [Not 24/7]
-https://cityeden.catcast.tv/content/47515/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="CityEdenBirmaPlay.ru@HD",Сити Эдем Бирма Play [Not 24/7]
-https://cityeden.catcast.tv/content/34364/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="CityEdenKinoAsia.ru@HD",Сити Эдем КиноАзия [Not 24/7]
-https://cityeden.catcast.tv/content/34393/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="CityEdenKinoArt.ru@HD",Сити Эдем КиноАрт [Not 24/7]
-https://cityeden.catcast.tv/content/38398/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="CityEdenKinoDetektiv.ru@HD",Сити Эдем КиноДетектив [Not 24/7]
 https://cityeden.catcast.tv/content/41327/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="CityEdenKinoDok.ru@HD",Сити Эдем КиноДок [Not 24/7]
-https://cityeden.catcast.tv/content/38354/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="CityEdenKinoDrama.ru@HD",Сити Эдем КиноДрама [Not 24/7]
-https://cityeden.catcast.tv/content/45269/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="CityEdenKinoKlassika.ru@HD",Сити Эдем КиноКлассика [Not 24/7]
 https://cityeden.catcast.tv/content/34185/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="CityEdenKinoKomediya.ru@HD",Сити Эдем КиноКомедия [Not 24/7]
-https://cityeden.catcast.tv/content/41331/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="CityEdenKinoMistika.ru@HD",Сити Эдем КиноМистика [Not 24/7]
 https://cityeden.catcast.tv/content/40783/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="CityEdenKinoSemya.ru@HD",Сити Эдем КиноСемья [Not 24/7]
-https://v2.catcast.tv/content/38128/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="CityEdenKinoFantastika.ru@HD",Сити Эдем КиноФантастика [Not 24/7]
-https://cityeden.catcast.tv/content/45268/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="CityEdenKinoAction.ru@HD",Сити Эдем КиноЭкшен [Not 24/7]
 https://cityeden.catcast.tv/content/41333/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="CityEdenClassicMusic.ru@HD",Сити Эдем Классическая Музыка [Not 24/7]
 https://cityeden.catcast.tv/content/47400/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="CityEdenMedZdrav.ru@HD",Сити Эдем МедЗдрав [Not 24/7]
-https://cityeden.catcast.tv/content/47519/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="CityEdenReceptyGurmana.ru@HD",Сити Эдем Рецепты Гурмана [Not 24/7]
-https://cityeden.catcast.tv/content/47516/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="CityEdenSirtakiTV.ru@HD",Сити Эдем Сиртаки ТВ [Not 24/7]
-https://cityeden.catcast.tv/content/46421/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="CityEdenTV.ru@HD",Сити Эдем ТВ Христианский [Not 24/7]
-https://cityeden.catcast.tv/content/34246/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="CityEdenTeleNovella.ru@HD",Сити Эдем ТелеНовелла [Not 24/7]
-https://cityeden.catcast.tv/content/46209/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="UnknownRussia.ru@SD",Неизвестная Россия (1080p)
-https://cdn.ntv.ru/unknown_russia/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="NTV.ru@Plus1",НТВ +1 (576p)
-https://cdn.ntv.ru/ntv1/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="NTV.ru@Plus2",НТВ +2 (576p)
-https://cdn.ntv.ru/ntv2/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="NTV.ru@Plus4",НТВ +4 (576p)
-https://cdn.ntv.ru/ntv4/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="NTV.ru@Plus7",НТВ +7 (576p)
-https://cdn.ntv.ru/ntv7/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="NTV.ru@HD",НТВ HD (1080p)
-https://cdn.ntv.ru/ntv0/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="NTVLaw.ru@SD",НТВ Право (576p)
-https://cdn.ntv.ru/th_pravo/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="NTVSeries.ru@SD",НТВ Сериал (576p)
-https://cdn.ntv.ru/th_serial/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="NTVStyle.ru@SD",НТВ Стиль (576p)
-https://cdn.ntv.ru/th_style/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="NTVHit.ru@SD",НТВ Хит (576p)
-https://cdn.ntv.ru/th_hit/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RTArabic.ru@SD",RT Arabic (1080p) [Geo-blocked]
-https://rt-arb.rttv.com/dvr/rtarab/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RTArabic.ru@SD",RT Arabic (1080p) [Geo-blocked]
-https://rt-arb.rttv.com/live/rtarab/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RTDocumentary.ru@English",RT Documentary English (1080p) [Geo-blocked]
-https://rt-rtd.rttv.com/dvr/rtdoc/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RTDocumentary.ru@English",RT Documentary English (1080p) [Geo-blocked]
-https://rt-rtd.rttv.com/live/rtdoc/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RTDocumentary.ru@Russian",RT Documentary Russian (1080p)
-https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RTenEspanol.ru@SD",RT en Español (1080p)
-#EXTVLCOPT:http-referrer=https://odysee.com/
-https://cloud.odysee.live/content/9f638b94d11d879726ae55dd5a0923621b96a45b/master.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RTenEspanol.ru@SD",RT en Español (1080p) [Geo-blocked]
-https://rt-esp.rttv.com/dvr/rtesp/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RTenEspanol.ru@SD",RT en Español (1080p) [Geo-blocked]
-https://rt-esp.rttv.com/live/rtesp/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RTFrance.fr@SD",RT France (1080p) [Geo-blocked]
-https://rt-fra.rttv.com/dvr/rtfrance/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RTFrance.fr@SD",RT France (1080p) [Geo-blocked]
-https://rt-fra.rttv.com/live/rtfrance/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RT.ru@SD",RT News (1080p) [Not 24/7]
-#EXTVLCOPT:http-referrer=https://odysee.com/
-https://cloud.odysee.live/content/fdd11cb3ab75f95efb7b3bc2d726aa13ac915b66/master.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RT.ru@SD",RT News (1080p) [Not 24/7]
-https://rt-glb.rttv.com/dvr/rtnews/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RT.ru@SD",RT News (1080p) [Not 24/7]
-https://rumble.com/live-hls-dvr/33aw1a/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RT.ru@SD",RT News (1080p) [Geo-blocked]
-https://rt-glb.rttv.com/live/rtnews/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="360.ru@SD",360° (1080p)
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-04-srt.smil/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="360News.ru@SD",360° Новости (1080p)
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="",FON Music (1080p)
 https://tntm.mediacdn.ru/cdn/tntmusic/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RTRPlaneta.ru@Europe",RTR Planeta Europe (720p) [Geo-blocked]
-https://stream.smotrim.ru/hls/planeta_rtr_euro/playlist.m3u8?entity=channel&id=510&sign=5c0ac65d75140fac2fd938d77c92138d
-#EXTINF:-1 group-title="Rusia" tvg-id="RTRPlaneta.ru@US",RTR Planeta USA (720p) [Geo-blocked]
-https://stream.smotrim.ru/hls/planeta_rtr_usa/playlist.m3u8?entity=channel&id=513&sign=3ac5d8e2db71ef7fc3d4becbff7512d8
-#EXTINF:-1 group-title="Rusia" tvg-id="RTRPlaneta.ru@Asia",Russia RTR Asia (720p) [Geo-blocked]
-https://stream.smotrim.ru/hls/planeta_rtr_asia/playlist.m3u8?entity=channel&id=511&sign=d1fe06cd922b67e412719536998fa43d
-#EXTINF:-1 group-title="Rusia" tvg-id="RTRPlaneta.ru@CIS",Russia RTR CIS (720p) [Geo-blocked]
-https://stream.smotrim.ru/hls/planeta_rtr_sng/playlist.m3u8?entity=channel&id=512&sign=2abaa592de074d65809a10b6bacc4410
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@Plus9",Russia-1 (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/9/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@Plus4",Russia-1 +4 (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/4/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@Plus5",Russia-1 +5 (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/5/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@Plus6",Russia-1 +6 (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/6/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@Plus7",Russia-1 +7 (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/7/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@Plus8",Russia-1 +8 (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/8/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Russia-1 HD (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@HD",Russia-24 HD (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/0/russia24-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RussiaK.ru@Plus2",Russia-K +2 (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/2/kultura-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RussiaK.ru@Plus4",Russia-K +4 (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/4/kultura-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RussiaK.ru@Plus7",Russia-K +7 (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/7/kultura-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Arktika24.ru@SD",Арктика 24 (Архангельск) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/arhangelsk/arktika24-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Bashkortostan24.ru@SD",Башкортостан 24 (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/ufa/bashkortostan24-hd/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="BigAsia.ru@SD",Большая Азия (720p)
 https://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="VestiFM.ru@HD",Вести ФМ
-https://player.smotrim.ru/iframe/stream/live_id/0487fd79-60e6-4333-a545-909d6e015173
 #EXTINF:-1 group-title="Rusia" tvg-id="VmesteRF.ru@SD",Вместе РФ (1080p)
 https://qcpdqumitwf.a.trbcdn.net/livemastersrt/pr4mw_lvie-vmesterf-srt.smil/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Volgograd24.ru@SD",Волгоград 24 (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/volgograd/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Volgograd24.ru@SD",Волгоград 24 (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/volgograd/volgograd24-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Vostok24.ru@SD",Восток 24 (Владивосток) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/vladivostok/vostok24-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="DumaTV.ru@SD",Дума ТВ (1080p) [Not 24/7]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
-https://dumatv.iptv2022.com/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Zapad24.ru@SD",Запад 24 (Калининград) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/kaliningrad/zapad24-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Kavkaz24.ru@SD",Кавказ 24 (Ставрополь) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/stavropol/kavkaz24-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="LenTV24.ru@SD",ЛенТВ24
-https://player.smotrim.ru/iframe/stream/live_id/3e95d201-f87d-4ac1-8897-db2c66bb9657
-#EXTINF:-1 group-title="Rusia" tvg-id="NizhniyNovgorod24.ru@SD",Нижний Новгород 24 (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/nigniynovgorod/nigniynovgorod24-hd/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="OTVPrim.ru@SD",ОТВ Приморье (720p)
 https://jz2lo90hnpy.a.trbcdn.net/livemaster/yo8gr_live-5gorrrfpouq.smil/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="",Россия 1 (+1) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/1/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="",Россия 1 (+2) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/2/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="",Россия 1 (+3) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/3/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Абакан) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/abakan/russia1-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Адыгея) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/maykop/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Алания) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/vladikavkaz/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Амур) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/blagoveshensk/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Анадырь) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/anadyr/russia1-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Барнаул) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/barnaul/russia1-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Белгород) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/belgorod/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Брянск) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/bryansk/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Бурятия) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/ulanude/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Владивосток) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/vladivostok/russia1-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Владимир) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/vladimir/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Волгоград-ТРВ) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/volgograd/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Вологда) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/vologda/russia1-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Воронеж) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/voroneg/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Вятка) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/kirov/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Горно-Алтайск) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/gornoaltaysk/russia1-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Грозный) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/grozniy/russia1-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Дальневосточная) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/habarovsk/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Дон-ТР) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/rostovdon/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Донецк) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/HO4y0CelYt0/russia1-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Ивтелерадио) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/ivanovo/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Ижевск) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/igevsk/russia1-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Иркутск) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/irkutsk/russia1-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Иртыш) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/omsk/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Кабардино-Балкария) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/nalchik/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Калининград) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/kaliningrad/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Калуга) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/kaluga/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Камчатка) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/petropavlosk/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Карелия) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/petrozavodsk/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Кострома) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/kostroma/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Краснодар) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/krasnodar/russia1-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Красноярск) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/krasnoyarsk/russia1-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Кузбасс) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/kemerovo/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Курган) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/kurgan/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Курск) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/kursk/russia1-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Липецк) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/lipetsk/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Лотос) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/astrahan/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Луганск) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/HO3gcQAHbok/russia1-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Магадан) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/magadan/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Марий Эл) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/yoshkar-ola/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Махачкала) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/mahachkala/russia1-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Мордовия) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/saransk/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Мурманск) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/murmansk/russia1-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Назрань) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/nazran/russia1-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Нижний Новгород) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/nigniynovgorod/russia1-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Новосибирск) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/novosibirsk/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Ока) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/ryazan/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Орёл) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/orel/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Оренбург) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/orenburg/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Пенза) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/penza/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Пермь) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/perm/russia1-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Поморье) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/arhangelsk/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Псков) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/pskov/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Салехард) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/salehad/russia1-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Самара) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/samara/russia1-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Санкт-Петербург) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/spb/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Саратов) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/saratov/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Саха) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/yakutsk/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Сахалин) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/ugnosahalinsk/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Симферополь) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/simferopol/russia1-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Славия) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/velikiy-novgorod/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Смоленск) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/smolensk/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Сочи) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/sochi/russia1-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Ставрополь) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/stavropol/russia1-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Сыктывкар) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/siktivkar/russia1-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Тамбов) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/tambov/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Татарстан) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/kazan/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Тверь) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/tver/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Томск) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/tomsk/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Тула) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/tula/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Тыва) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/kisil/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Тюмень) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/tumen/russia1-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Ульяновск) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/ulyanovsk/russia1-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Урал) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/ekaterinburg/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Уфа) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/ufa/russia1-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Ханты-Мансийск) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/hantimansisk/russia1-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Челябинск) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/chelyabinsk/russia1-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Черкесск) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/cherkessk/russia1-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Чита) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/chita/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Чувашия) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/cheboksar/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Элиста) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/elista/russia1-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (Ярославль) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/yaroslavl/russia1-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Архангельск) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/arhangelsk/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Астрахань) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/astrahan/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Белгород) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/belgorod/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Благовещенск) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/blagoveshensk/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Брянск) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/bryansk/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Великий Новгород) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/velikiy-novgorod/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Владикавказ) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/vladikavkaz/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Владимир) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/vladimir/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Воронеж) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/voroneg/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Екатеринбург) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/ekaterinburg/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Иваново) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/ivanovo/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Йошкар-Ола) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/yoshkar-ola/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Казань) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/kazan/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Калининград) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/kaliningrad/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Калуга) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/kaluga/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Кемерово) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/kemerovo/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Киров) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/kirov/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Кострома) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/kostroma/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Курган) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/kurgan/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Кызыл) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/kisil/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Липецк) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/lipetsk/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Магадан) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/magadan/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Майкоп) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/maykop/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Нальчик) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/nalchik/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Новосибирск) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/novosibirsk/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Омск) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/omsk/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Орёл) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/orel/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Оренбург) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/orenburg/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Пенза) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/penza/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Петрозаводск) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/petrozavodsk/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Петропавловск-Камчатский) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/petropavlosk/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Псков) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/pskov/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Ростов-на-Дону) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/rostovdon/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Рязань) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/ryazan/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Санкт-Петербург) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/spb/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Саранск) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/saransk/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Саратов) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/saratov/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Смоленск) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/smolensk/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Тамбов) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/tambov/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Тверь) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/tver/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Томск) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/tomsk/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Тула) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/tula/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Улан-Удэ) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/ulanude/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Хабаровск) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/habarovsk/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Чебоксары) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/cheboksar/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Чита) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/chita/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Южно-Сахалинск) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/ugnosahalinsk/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@HD",Россия 1 HD (Якутск) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/yakutsk/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (576p)
-https://live-gtrk.smotrim.ru/vgtrk/0/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Абакан) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/abakan/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Анадырь) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/anadyr/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Архангельск) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/arhangelsk/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Астрахань) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/astrahan/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Барнаул) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/barnaul/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Белгород) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/belgorod/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Биробиджан) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/birobidgan/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Благовещенск) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/blagoveshensk/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Брянск) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/bryansk/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Великий Новгород) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/velikiy-novgorod/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Владивосток) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/vladivostok/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Владикавказ) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/vladikavkaz/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Владимир) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/vladimir/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Волгоград) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/volgograd/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Вологда) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/vologda/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Воронеж) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/voroneg/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Горно-Алтайск) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/gornoaltaysk/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Грозный) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/grozniy/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Екатеринбург) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/ekaterinburg/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Иваново) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/ivanovo/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Ижевск) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/igevsk/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Иркутск) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/irkutsk/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Йошкар-Ола) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/yoshkar-ola/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Казань) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/kazan/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Калининград) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/kaliningrad/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Калуга) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/kaluga/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Кемерово) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/kemerovo/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Киров) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/kirov/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Кострома) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/kostroma/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Краснодар) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/krasnodar/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Красноярск) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/krasnoyarsk/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Курган) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/kurgan/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Курск) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/kursk/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Кызыл) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/kisil/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Липецк) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/lipetsk/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Магадан) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/magadan/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Майкоп) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/maykop/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Махачкала) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/mahachkala/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Мурманск) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/murmansk/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Назрань) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/nazran/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Нальчик) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/nalchik/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Нижний Новгород) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/nigniynovgorod/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Новосибирск) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/novosibirsk/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Омск) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/omsk/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Орёл) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/orel/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Оренбург) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/orenburg/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Пенза) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/penza/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Пермь) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/perm/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Петрозаводск) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/petrozavodsk/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Петропавловск-Камчатский) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/petropavlosk/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Псков) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/pskov/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Ростов-на-Дону) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/rostovdon/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Рязань) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/ryazan/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Салехард) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/salehad/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Самара) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/samara/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Санкт-Петербург) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/spb/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Саранск) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/saransk/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Саратов) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/saratov/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Симферополь) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/simferopol/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Смоленск) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/smolensk/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Сочи) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/sochi/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Ставрополь) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/stavropol/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Сыктывкар) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/siktivkar/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Тамбов) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/tambov/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Тверь) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/tver/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Томск) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/tomsk/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Тула) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/tula/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Тюмень) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/tumen/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Улан-Удэ) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/ulanude/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Ульяновск) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/ulyanovsk/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Уфа) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/ufa/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Хабаровск) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/habarovsk/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Ханты-Мансийск) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/hantimansisk/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Чебоксары) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/cheboksar/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Челябинск) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/chelyabinsk/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Черкесск) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/cherkessk/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Чита) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/chita/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Элиста) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/elista/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Южно-Сахалинск) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/ugnosahalinsk/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Якутск) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/yakutsk/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (Ярославль) (576p)
-https://live-gtrk.smotrim.ru/vgtrk/yaroslavl/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 International
-https://player.smotrim.ru/iframe/stream/live_id/3214d57c-8651-435a-938c-be13bfd00a04
-#EXTINF:-1 group-title="Rusia" tvg-id="Samara24.ru@SD",Самара 24 (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/samara/samara24-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="SanktPeterburg.ru@SD",Санкт-Петербург
-https://player.smotrim.ru/iframe/stream/live_id/1a30bc46-0b5f-4f48-a3df-97e33bde0aa8
-#EXTINF:-1 group-title="Rusia" tvg-id="Sibir24.ru@KYA",Сибирь 24 (Красноярск) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/krasnoyarsk/sibir24-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Sibir24.ru@NVS",Сибирь 24 (Новосибирск) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/novosibirsk/sibir24-hd/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Smotrim100Detskoe.ru@SD",Смотрим 100% Детское
-https://player.smotrim.ru/iframe/stream/live_id/29d87e02-f367-48b1-b63e-6ce7923ab089
-#EXTINF:-1 group-title="Rusia" tvg-id="Smotrim100Klassika.ru@SD",Смотрим 100% Классика
-https://player.smotrim.ru/iframe/stream/live_id/78a66c7c-df38-4091-b2e1-9eeeb4c96338
-#EXTINF:-1 group-title="Rusia" tvg-id="Smotrim100Lyubov.ru@SD",Смотрим 100% Любовь
-https://player.smotrim.ru/iframe/stream/live_id/0d85159d-e782-4260-ac99-ac8c55df4248
-#EXTINF:-1 group-title="Rusia" tvg-id="Smotrim100Muzhskoe.ru@SD",Смотрим 100% Мужское
-https://player.smotrim.ru/iframe/stream/live_id/30acd0b6-e010-4230-bad1-3af77619226d
-#EXTINF:-1 group-title="Rusia" tvg-id="Smotrim100Prazdnik.ru@SD",Смотрим 100% Праздник
-https://player.smotrim.ru/iframe/stream/live_id/0cff8c9f-76c8-4b4a-9f23-90aa5a542564
-#EXTINF:-1 group-title="Rusia" tvg-id="Smotrim100Fakty.ru@SD",Смотрим 100% Факты
-https://player.smotrim.ru/iframe/stream/live_id/02cbebc5-c55d-4a02-9370-7330c9e5d34f
 #EXTINF:-1 group-title="Rusia" tvg-id="SmotrimChestnyyDetektiv.ru@SD",Смотрим Честный Детектив (1080p)
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="SolovyovLive.ru@SD",Соловьев LIVE
-https://player.smotrim.ru/iframe/stream/live_id/985d5c7b-9727-4942-a4ba-a6e852caf0c1
 #EXTINF:-1 group-title="Rusia" tvg-id="Surgut24.ru@SD",СургутИнформТВ
 https://sitv.ru/vgtrk/stv.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="TelekanalKrasnodar.ru@HD",Телеканал Краснодар (1080p)
 https://live-tvkrasnodar.cdnvideo.ru/tvkrasnodar/tvkrasnodar.sdp/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Tolk.ru@HD",Толк (720p)
 https://live-tolknews.cdnvideo.ru/tolknews/stream/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Ural24.ru@SD",Урал 24 (Челябинск) (1080p)
-https://live-gtrk.smotrim.ru/vgtrk/chelyabinsk/ural24-hd/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="UgraTV.ru@SD",Югра (1080p)
 https://live-ugratv.cdnvideo.ru/ugratv/ugratv/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Channel5.ru@SD",5 Канал (576p)
-#EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
-https://streaming.televizor-24-tochka.ru/live/8.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="RTDocumentary.ru@Russian",RT Documentary Russian (720p)
 https://streaming.thestream.cyou/live/554.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Domkino.ru@SD",Дом Кино (576p)
 https://streaming.thestream.cyou/live/44.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Domashniy.ru@SD",Домашний (576p)
-#EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
-https://streaming.televizor-24-tochka.ru/live/17.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="ZaTV.ru@SD",За!ТВ (576p)
 https://streaming.televizor-24-tochka.ru/live/25.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Zvezda.ru@SD",Звезда (576p)
-#EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
-https://streaming.televizor-24-tochka.ru/live/21.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Zvezda.ru@SD",Звезда (576p)
 https://streaming.televizor-24-tochka.ru/live/748.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Carousel.ru@SD",Карусель (576p)
-#EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
-https://streaming.televizor-24-tochka.ru/live/11.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Carousel.ru@SD",Карусель (576p)
 https://streaming.televizor-24-tochka.ru/live/232.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Crimea24.ru@SD",Крым 24 (576p)
 https://streaming.televizor-24-tochka.ru/live/28.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Lugansk24.ua@SD",Луганск 24 (576p)
 https://streaming.televizor-24-tochka.ru/live/29.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Mir.ru@SD",МИР (576p)
-#EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
-https://streaming.televizor-24-tochka.ru/live/22.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="MuzTV.ru@SD",МузТВ (576p)
-#EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
-https://streaming.televizor-24-tochka.ru/live/20.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="MuzTV.ru@SD",МузТВ (576p)
 https://streaming.televizor-24-tochka.ru/live/618.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="NTV.ru@SD",НТВ (576p)
-#EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
-https://streaming.televizor-24-tochka.ru/live/7.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="NTVMir.ru@SD",НТВ Мир (576p)
 https://streaming.thestream.cyou/live/213.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="ChannelOne.ru@SD",Первый канал (576p)
-#EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
-https://streaming.televizor-24-tochka.ru/live/4.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="ChannelOne.ru@Europe",Первый канал Европа (576p)
 https://streaming.thestream.cyou/live/210.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="PervyyRespublikanskiy.ru@SD",Первый Республиканский (576p)
 https://streaming.televizor-24-tochka.ru/live/27.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Pobeda.ru@SD",Победа (576p)
 https://streaming.thestream.cyou/live/43.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Friday.ru@SD",Пятница! (576p)
-#EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
-https://streaming.televizor-24-tochka.ru/live/19.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (576p)
-#EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
-https://streaming.televizor-24-tochka.ru/live/5.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (576p)
-#EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
-https://streaming.televizor-24-tochka.ru/live/10.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (576p)
 https://streaming.televizor-24-tochka.ru/live/30.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RussiaK.ru@SD",Россия К (576p)
-#EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
-https://streaming.televizor-24-tochka.ru/live/9.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="RTRPlaneta.ru@Asia",Россия-РТР (576p)
 https://streaming.televizor-24-tochka.ru/live/211.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="STS.ru@SD",СТС (576p)
-#EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
-https://streaming.televizor-24-tochka.ru/live/16.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="STS.ru@SD",СТС (576p)
 https://streaming.televizor-24-tochka.ru/live/296.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Tavriya.ru@SD",Таврия (576p)
 https://streaming.televizor-24-tochka.ru/live/24.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="TV3.ru@SD",ТВ3 (576p)
-#EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
-https://streaming.televizor-24-tochka.ru/live/18.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="TVCentr.ru@SD",ТВ Центр (576p)
-#EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
-https://streaming.televizor-24-tochka.ru/live/13.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="TNT.ru@SD",ТНТ (576p)
-#EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
-https://streaming.televizor-24-tochka.ru/live/23.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="TNT.ru@SD",ТНТ (576p)
 https://streaming.televizor-24-tochka.ru/live/38.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="TVBRICSChinese.cn@SD",TV BRICS Chinese (1080p)
@@ -2215,328 +1063,73 @@ https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8
 https://rusbrics.mediacdn.ru/cdn/brics/russian/playlist.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="TVBRICSSpanish.es@HD",TV BRICS Spanish (1080p)
 https://espbrics.mediacdn.ru/cdn/brics/spanish/playlist.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="2x2.ru@SD",2x2 (576p)
-http://31.148.48.15/2x2/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Seven.ru@SD",7TV (576p)
-http://31.148.48.15/7TV/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="365daysTV.ru@SD",365 Дней (576p)
-http://31.148.48.15/365_dney/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="scifi.ru@SD",.sci-fi (576p)
-http://31.148.48.15/SONY_SCI_FI/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="A1.ru@SD",Amedia 1 (576p)
-http://31.148.48.15/A1/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="A2.ru@SD",Amedia 2 (576p)
-http://31.148.48.15/A2/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="AmediaHit.ru@SD",Amedia Hit (720p)
-http://31.148.48.15/Amedia_HIT_HD/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="AmediaPremium.ru@SD",Amedia Premium (720p)
-http://31.148.48.15/Amedia_Premium_HD/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Ani.ru@SD",Ani (576p)
-http://31.148.48.15/Ani/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="BRIDGE.ru@SD",BRIDGE (576p)
-http://31.148.48.15/Bridge_TV/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="BRIDGEClassic.ru@SD",BRIDGE Classic (576p)
-http://31.148.48.15/Bridge_TV_Classic/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="BRIDGEDeluxe.ru@SD",BRIDGE Deluxe (1080p)
-http://31.148.48.15/Bridge_TV_HD/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="BRIDGEHits.ru@SD",BRIDGE Hits (576p)
-http://31.148.48.15/Bridge_TV_Dance/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Carousel.ru@SD",Carousel (1080p)
-http://31.148.48.15/Karusel_HD/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="EnglishClass.ru@SD",English Class HD (1080p)
-http://31.148.48.15/English_club_TV_HD/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="EuropaPlusTV.ru@SD",Europa Plus TV (1080p)
-http://31.148.48.15/Europa_Plus_HD/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="FAN.ru@SD",FAN (1080p)
-http://31.148.48.15/Fan/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="FashionLifeStyle.ru@SD",FASHION & LIFESTYLE (1080p)
-http://31.148.48.15/Fashion_One_HD/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="FoodTime.ru@SD",FoodTime (1080p)
-http://31.148.48.15/Eda_Premium_HD/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Hollywood.ru@SD",Hollywood (576p)
-http://31.148.48.15/AMC/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Hollywood.ru@SD",Hollywood HD (1080p)
-http://31.148.48.15/MGM_HD/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="KHL.ru@SD",KHL (720p)
-http://31.148.48.15/KHL_TV/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="KHLPrime.ru@SD",KHL Prime (720p)
-http://31.148.48.15/KHL_TV_HD/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="MatchStrana.ru@SD",Match! Strana (720p)
-http://31.148.48.15/Match_Strana/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="MMATV.us@SD",MMA-TV (576p)
-http://31.148.48.15/M1_Global/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RTGTV.ru@SD",RTG TV (720p)
-http://31.148.48.15/RTG_HD/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RTGTV.ru@SD",RTG TV (576p)
-http://31.148.48.15/RTG/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RUTV.ru@SD",RU.TV (576p)
-http://31.148.48.15/RU_TV/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="STSkids.ru@SD",STS kids (1080p)
-http://31.148.48.15/STS_Kids_HD/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="TERRA.ru@SD",Terra (576p)
-http://31.148.48.15/Terra/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="TERRA.ru@SD",Terra HD (720p)
-http://31.148.48.15/Terra_HD/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="TravelPlusAdventure.ru@SD",Travel+Adventure (1080p)
-http://31.148.48.15/Travel_Adventure_HD/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="vijuTV1000russkoe.ru@SD",viju TV1000 Русское (576p)
-http://31.148.48.15/TV1000_Russkoe_kino/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="AutoPlus.ru@SD",Авто Плюс (576p)
-http://31.148.48.15/Avto_Plus/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Belarus24.by@SD",Беларусь 24 (576p)
-http://31.148.48.15/Belarus_24/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="BoksTV.ru@SD",Бокс ТВ (720p)
-http://31.148.48.15/Boks_TV/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Vremya.ru@SD",Время (576p)
-http://31.148.48.15/Vremya/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Doctor.ru@SD",Доктор (1080p)
-http://31.148.48.15/Doktor/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="DomkinoPremium.ru@SD",Дом Кино Премиум HD (1080p)
-http://31.148.48.15/Dom_Kino_Premium_HD/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Evrokino.ru@SD",Еврокино (576p)
-http://31.148.48.15/Evrokino/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="",Жара TV (576p)
-http://31.148.48.15/Zhara/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="ZhivayaPlaneta.ru@SD",Живая Планета (576p)
-http://31.148.48.15/Zhivaya_Planeta/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Zhivi.ru@SD",ЖИВИ! (1080p)
-http://31.148.48.15/Zhivi/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Zvezda.ru@SD",Звезда (+4) (576p)
-http://31.148.48.15/Zvezda/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="ZdorovoeTV.ru@SD",Здоровое ТВ (576p)
-http://31.148.48.15/Zdorovoe_TV/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="ZooTV.ru@SD",Зоо ТВ (576p)
-http://31.148.48.15/Zoo_TV/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="IllusionPlus.ru@SD",Иллюзион+ (576p)
-http://31.148.48.15/Illusion_plus/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="India.ru@SD",Индия (576p)
-http://31.148.48.15/Zee_TV_Russia/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Istoriya.ru@SD",История (576p)
-http://31.148.48.15/Istoriya/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="KVNTV.ru@SD",КВН ТВ (576p)
-http://31.148.48.15/KVN_TV/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Kineko.ru@SD",Кинеко (1080p)
-http://31.148.48.15/Kineko_HD/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="KinoTV.ru@SD",КИНО ТВ (720p)
-http://31.148.48.15/Kino_TV_HD/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="KinoTV.ru@SD",КИНО ТВ (576p)
-http://31.148.48.15/Kino_TV/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Kinopokaz.ru@SD",Кинопоказ (576p)
-http://31.148.48.15/Kinopokaz/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="KinoSat.ru@SD",КИНОСАТ (576p)
-http://31.148.48.15/Kineko/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Ktoestkto.ru@SD",Кто есть Кто (576p)
-http://31.148.48.15/Kto_est_kto/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="",Кухня ТВ (576p)
-http://31.148.48.15/Kuhnya_TV/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Mama.ru@SD",Мама (576p)
-http://31.148.48.15/Mama/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="MatchArena.ru@SD",МАТЧ! Арена (720p)
-http://31.148.48.15/Match_Arena_HD/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="MatchArena.ru@SD",МАТЧ! Арена (576p)
-http://31.148.48.15/Match_Arena/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="MatchBoets.ru@SD",МАТЧ! Боец (576p)
-http://31.148.48.15/Match_Boec/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="MatchIgra.ru@SD",МАТЧ! Игра (720p)
-http://31.148.48.15/Match_Igra_HD/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="MatchIgra.ru@SD",МАТЧ! Игра (576p)
-http://31.148.48.15/Match_Igra/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="MatchStrana.ru@SD",МАТЧ! Страна (576p)
-http://31.148.48.15/Match_Nash_Sport/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Mir24.ru@SD",Мир 24 (576p)
-http://31.148.48.15/Mir_24/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Mir.ru@Plus4",Мир (+4) (576p)
-http://31.148.48.15/Mir/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="MirSeriala.ru@SD",Мир Сериала (576p)
-http://31.148.48.15/Mir_Seriala/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="MoyaPlaneta.ru@SD",Моя Планета (720p)
-http://31.148.48.15/Moya_Planeta_HD/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Mult.ru@SD",Мульт (1080p)
-http://31.148.48.15/Mult_HD/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Mult.ru@SD",Мульт (576p)
-http://31.148.48.15/Mult/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Multimuzyka.ru@SD",Мульт и Музыка (576p)
-http://31.148.48.15/Multimuzika/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Multilandia.ru@SD",Мультиландия (576p)
-http://31.148.48.15/Multilandiya/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Nauka.ru@SD",НАУКА (1080p)
-http://31.148.48.15/Nauka_2.0/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Nostalgia.ru@SD",Ностальгия (576p)
-http://31.148.48.15/Nostalgiya/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="NTV.ru@SD",НТВ (+4) (576p)
-http://31.148.48.15/NTV/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="o2tv.ru@SD",о2тв (720p)
-http://31.148.48.15/O2_HD/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="OTR.ru@SD",ОТР (576p)
-http://31.148.48.15/OTR/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="ChannelOne.ru@SD",Первый канал (1080p)
-http://31.148.48.15/Pervii_kanal_HD/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Poehali.ru@SD",Поехали! (1080p)
-http://31.148.48.15/Poehali/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Friday.ru@SD",Пятница! (576p)
-http://31.148.48.15/Pyatnica/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RBKTV.ru@SD",РБК (576p)
-http://31.148.48.15/RBK/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RodnoeKino.ru@SD",Родное Кино (576p)
-http://31.148.48.15/Rodnoe_kino/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@Plus6",Россия 1 (+6) (576p)
-http://31.148.48.15/Rossiya_1/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (576p)
-http://31.148.48.15/Rossiya_24/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RusskiyBestseller.ru@SD",Русский Бестселлер (576p)
-http://31.148.48.15/Russkiy_Bestseller/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RusskiyDetektiv.ru@SD",Русский Детектив (576p)
-http://31.148.48.15/Russkiy_Detektiv/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RusskiyIllusion.ru@SD",Русский Иллюзион (576p)
-http://31.148.48.15/Russkiy_illusion/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russkiyroman.ru@SD",Русский Роман (1080p)
-http://31.148.48.15/Russkiy_Roman_HD/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Russkiyroman.ru@SD",Русский Роман (576p)
-http://31.148.48.15/Russkiy_Roman/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="RussianExtreme.ru@SD",Русский Экстрим (576p)
-http://31.148.48.15/Russkiy_Ekstrim/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Ryzhiy.ru@SD",Рыжий (576p)
-http://31.148.48.15/Rizhiy/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="SanktPeterburg.ru@SD",Санкт-Петербург (576p)
-http://31.148.48.15/Sankt_Peterburg/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Saphire.ru@SD",Сапфир (720p)
-http://31.148.48.15/Sapfir_HD/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Saphire.ru@SD",Сапфир (576p)
-http://31.148.48.15/Sapfir/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Sarafan.ru@SD",Сарафан (576p)
-http://31.148.48.15/Sarafan/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="STS.ru@SD",СТС (+4) (576p)
-http://31.148.48.15/STS/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="STSLove.ru@SD",СТС Love (576p)
-http://31.148.48.15/STS_Love/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Subbota.ru@SD",Суббота! (576p)
-http://31.148.48.15/Super/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Teatr.ru@SD",Театр (576p)
-http://31.148.48.15/Sochi_HD/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Teatr.ru@SD",Театр (576p)
-http://31.148.48.15/Sochi_HD/video.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Telecafe.ru@SD",Телекафе (576p)
-http://31.148.48.15/Telekafe/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Teleputeshestviya.ru@SD",Телепутешествия (576p)
-http://31.148.48.15/Teleputeshestviya/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="TNT4.ru@SD",ТНТ4 (576p)
-http://31.148.48.15/TNT4/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="TNT.ru@SD",ТНТ (+4) (576p)
-http://31.148.48.15/TNT/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Tonus.ru@SD",Тонус (576p)
-http://31.148.48.15/Zdorovie/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="TochkaTV.ru@SD",Точка ТВ (576p)
-http://31.148.48.15/Tochka_TV/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Unikum.ru@SD",Уникум (576p)
-http://31.148.48.15/Detskiy/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="FeniksplusKino.ru@SD",Феникс плюс Кино (576p)
-http://31.148.48.15/Feniks_plus_kino/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="Che.ru@SD",Че! (576p)
-http://31.148.48.15/Che/index.m3u8
-#EXTINF:-1 group-title="Rusia" tvg-id="U.ru@SD",Ю (576p)
-http://31.148.48.15/U/index.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="2x2.ru@SD",2х2 (450p) [Geo-blocked]
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Vostok24.ru@SD",Восток 24 (Владивосток) [Geo-blocked]
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 http://s91030.cdn.ngenix.net/hls/CH_R01_OTT_DV_VLD_VOSTOK24_OTT/variant.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Domashniy.ru@SD",Домашний (540p) [Geo-blocked]
-#EXTVLCOPT:http-user-agent=WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY/variant.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Zvezda.ru@SD",Звезда (450p) [Geo-blocked]
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_ZVEZDA/variant.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Carousel.ru@SD",Карусель (540p) [Geo-blocked]
-#EXTVLCOPT:http-user-agent=WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL/variant.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Kuban24.ru@SD",Кубань 24 [Geo-blocked]
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R04_KUBAN24/variant.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="RussiaK.ru@SD",Культура (540p) [Geo-blocked]
-#EXTVLCOPT:http-user-agent=WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK/variant.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="LenTV24.ru@SD",Лен ТВ 24 (540p) [Geo-blocked]
-#EXTVLCOPT:http-user-agent=WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer
 https://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R02_LENTVSD/variant.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Mir.ru@SD",Мир (450p) [Geo-blocked]
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_MIR/variant.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Mir.ru@Plus7",Мир +7 (450p) [Geo-blocked]
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_MIR_7/variant.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="MuzTV.ru@SD",Муз ТВ (450p) [Geo-blocked]
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV/variant.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="NovgorOblTV.ru@HD",Новгородское областное телевидение [Geo-blocked]
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://rt-nw-novg-htlive.cdn.ngenix.net/hls/CH_R02_NOVGORODTV/variant.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="NTV.ru@SD",НТВ (540p) [Geo-blocked]
-#EXTVLCOPT:http-user-agent=WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV/variant.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="NTK21.ru@HD",НТК 21 (Биробиджан) [Geo-blocked]
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://s97982.cdn.ngenix.net/hls/CH_R79_OTT_DV_HVSK_NTK/variant.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="OTR.ru@SD",ОТР (450p) [Geo-blocked]
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_OTR/variant.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="ChannelOne.ru@SD",Первый канал (450p) [Geo-blocked]
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD/variant.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Prima.ru@SD",Прима (1080p) [Geo-blocked]
-#EXTVLCOPT:http-user-agent=WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer
 https://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R11_OTT_SIB_KRSK_STS/variant.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Friday.ru@SD",Пятница! (540p) [Geo-blocked]
-#EXTVLCOPT:http-user-agent=WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_PYATNIZZA/variant.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Channel5.ru@SD",Пятый Канал (540p) [Geo-blocked]
-#EXTVLCOPT:http-user-agent=WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_5TV/variant.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="RENTV.ru@SD",РЕН ТВ (540p) [Geo-blocked]
-#EXTVLCOPT:http-user-agent=WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV/variant.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Russia1.ru@SD",Россия 1 (450p) [Geo-blocked]
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1/variant.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Russia24.ru@SD",Россия 24 (450p) [Geo-blocked]
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 http://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA24/variant.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="RussiaK.ru@SD",Россия К (450p) [Geo-blocked]
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 http://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK/variant.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="SanktPeterburg.ru@SD",Санкт-Петербург HD
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R02_SPBREGIONALHD/variant.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Solnce.ru@SD",Солнце (450p) [Geo-blocked]
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 http://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY/variant.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Spas.ru@SD",Спас (450p) [Geo-blocked]
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_SPAS/variant.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="STS.ru@SD",СТС (540p) [Geo-blocked]
-#EXTVLCOPT:http-user-agent=WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_STS/variant.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="STSLove.ru@SD",СТС Love (540p) [Geo-blocked]
-#EXTVLCOPT:http-user-agent=WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_STSLOVE/variant.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Subbota.ru@SD",Суббота! (450p) [Geo-blocked]
-#EXTVLCOPT:http-user-agent=WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER/variant.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="TVCentr.ru@SD",ТВ Центр (450p) [Geo-blocked]
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_TVC/variant.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="TV3.ru@SD",ТВ-3 (540p) [Geo-blocked]
-#EXTVLCOPT:http-user-agent=WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_TV3/variant.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="TNT.ru@SD",ТНТ (540p) [Geo-blocked]
-#EXTVLCOPT:http-user-agent=WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="TNT4.ru@SD",ТНТ4 (450p) [Geo-blocked]
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="Che.ru@SD",Че! (540p) [Geo-blocked]
-#EXTVLCOPT:http-user-agent=WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ/variant.m3u8
 #EXTINF:-1 group-title="Rusia" tvg-id="U.ru@SD",Ю (450p) [Geo-blocked]
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 http://zabava-htlive.cdn.ngenix.net/hls/CH_U/variant.m3u8
